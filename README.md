@@ -36,31 +36,38 @@ An end-to-end supply chain analytics platform built with Python, SQL, Machine Le
 
 ##  Project Structure
 
+```text
 supply_chain_ai/
+├── assets/
+│   ├── alerts.png
+│   ├── anomaly.png
+│   ├── overview.png
+│   └── report.png
 ├── dashboard/
-│   └── app.py                  Streamlit dashboard
+│   └── app.py
 ├── data/
-│   ├── powerbi_export/         CSVs for Power BI
+│   ├── powerbi_export/
 │   ├── processed/
-│   │   └── .gitkeep            placeholder
-│   ├── raw/                    generated CSVs
-│   ├── etl.py                  ETL pipeline
-│   ├── export_for_powerbi.py   Power BI exporter
-│   ├── generate_data.py        data generator
-│   └── supply_chain.db         SQLite database
+│   │   └── .gitkeep
+│   ├── raw/
+│   ├── etl.py
+│   ├── export_for_powerbi.py
+│   ├── generate_data.py
+│   └── supply_chain.db
 ├── models/
-│   ├── saved/                  trained .pkl files
-│   ├── anomaly_detection.py    Isolation Forest
-│   ├── delay_prediction.py     XGBoost classifier
-│   └── demand_forecast.py      XGBoost regressor
+│   ├── saved/
+│   ├── anomaly_detection.py
+│   ├── delay_prediction.py
+│   └── demand_forecast.py
 ├── notebooks/
-│   └── .gitkeep                placeholder
+│   └── .gitkeep
 ├── reports/
-│   ├── generated/              PDF reports
-│   └── auto_report.py          report generator
-├── .gitignore                 
-├── README.md                  
-└── venv/                      
+│   ├── generated/
+│   └── auto_report.py
+├── .gitignore
+├── LICENSE
+└── README.md
+```                   
 
 ---
 
