@@ -1,0 +1,801 @@
+shipment_id,dispatch_date,route,supplier,product,quantity,expected_days,actual_days,delayed,distance_km,vehicle_load_pct
+9F13DBF7,2025-09-30,Mumbai-Chennai,ReliSource,Scanner,86,7,10,1,1627,71.8
+645642C7,2026-01-02,Bangalore-Hyderabad,FastShip Inc,Scanner,17,6,7,1,1816,58.4
+52C65228,2025-11-22,Bangalore-Hyderabad,FastShip Inc,Headphones,99,4,4,0,1931,42.8
+67D6DC4C,2025-10-03,Bangalore-Hyderabad,GlobalParts Ltd,Scanner,21,4,4,0,1657,72.1
+A468FF49,2025-09-13,Delhi-Bangalore,GlobalParts Ltd,Mouse,15,3,3,0,284,99.6
+30D9B4EE,2026-01-06,Bangalore-Hyderabad,FastShip Inc,Webcam,24,6,6,0,620,73.7
+E2B523E7,2025-11-07,Mumbai-Chennai,FastShip Inc,Keyboard,48,2,5,1,1118,72.4
+9F7F413D,2025-11-18,Mumbai-Chennai,TechSupply Co,Laptop,52,3,5,1,1222,86.1
+F0B727AC,2025-11-22,Delhi-Bangalore,TechSupply Co,Printer,65,5,5,0,878,78.8
+C0B445ED,2026-03-31,Mumbai-Chennai,PrimeParts,Keyboard,73,4,5,1,1692,94.4
+BAC067F5,2026-02-08,Mumbai-Delhi,ReliSource,Laptop,18,5,5,0,1588,73.1
+7CDECBB0,2025-11-24,Bangalore-Hyderabad,PrimeParts,Mouse,58,4,3,0,931,45.5
+D4406202,2026-05-12,Delhi-Bangalore,PrimeParts,Printer,29,2,4,1,1800,96.1
+069DFD41,2025-07-11,Mumbai-Delhi,TechSupply Co,Printer,58,4,4,0,1586,80.3
+FFDDD7F0,2025-06-05,Bangalore-Hyderabad,GlobalParts Ltd,USB Hub,41,2,4,1,1435,76.3
+FF9C1C10,2025-06-12,Mumbai-Chennai,ReliSource,Keyboard,92,2,5,1,1948,65.7
+8E61F6F7,2025-09-26,Mumbai-Delhi,FastShip Inc,Webcam,45,5,5,0,830,98.7
+89401488,2026-03-20,Delhi-Bangalore,ReliSource,Desk Chair,57,6,5,0,791,49.8
+E09B5F22,2025-08-09,Bangalore-Hyderabad,GlobalParts Ltd,Scanner,77,7,8,1,376,48.6
+752F71CF,2026-03-03,Chennai-Delhi,FastShip Inc,Monitor,76,4,5,1,1748,62.5
+89CE7C04,2026-03-13,Mumbai-Chennai,ReliSource,Keyboard,72,2,3,1,1146,82.6
+4A280491,2025-10-14,Delhi-Bangalore,ReliSource,Headphones,71,3,3,0,1204,42.5
+DCDA2ACD,2026-04-24,Chennai-Delhi,FastShip Inc,USB Hub,72,4,9,1,1715,67.8
+43F34617,2026-03-27,Mumbai-Delhi,GlobalParts Ltd,Headphones,39,2,7,1,1511,90.1
+8DED90EB,2025-11-01,Mumbai-Chennai,ReliSource,Keyboard,63,5,4,0,1608,78.7
+37383EDD,2025-12-09,Mumbai-Chennai,ReliSource,Monitor,77,2,1,0,1726,61.7
+84D5E370,2025-08-06,Bangalore-Hyderabad,FastShip Inc,USB Hub,89,5,7,1,1875,47.2
+231E1537,2026-05-16,Chennai-Delhi,TechSupply Co,Headphones,21,6,9,1,1391,43.5
+1E3ED596,2025-08-10,Delhi-Bangalore,FastShip Inc,Keyboard,7,4,5,1,758,61.7
+7CB6BD5A,2025-10-08,Mumbai-Delhi,FastShip Inc,Headphones,68,7,7,0,1508,96.2
+06532E0A,2026-03-02,Delhi-Bangalore,TechSupply Co,Scanner,97,6,6,0,542,72.6
+823E4459,2026-02-22,Mumbai-Chennai,FastShip Inc,Webcam,13,4,9,1,1294,74.8
+DEBD14F4,2025-07-03,Delhi-Bangalore,PrimeParts,Headphones,48,3,2,0,1794,69.1
+BDBA57B1,2025-10-27,Mumbai-Delhi,GlobalParts Ltd,Keyboard,65,4,4,0,652,89.9
+1C2851E1,2025-12-14,Chennai-Delhi,PrimeParts,Printer,90,6,8,1,1748,88.2
+851FC0D5,2025-08-09,Mumbai-Delhi,TechSupply Co,Keyboard,3,5,6,1,1182,60.9
+EB7563FE,2025-07-10,Delhi-Bangalore,ReliSource,Scanner,67,7,7,0,1763,98.2
+05418E50,2026-02-19,Mumbai-Chennai,TechSupply Co,Monitor,29,3,6,1,463,91.4
+34E4E4CD,2026-05-08,Delhi-Bangalore,FastShip Inc,Keyboard,27,3,6,1,466,98.9
+3A8C498A,2026-01-19,Mumbai-Delhi,TechSupply Co,Laptop,100,5,8,1,1191,85.4
+50CA9A0F,2026-04-15,Mumbai-Delhi,TechSupply Co,Printer,76,2,2,0,321,68.1
+3BAB5CD3,2026-02-11,Mumbai-Delhi,FastShip Inc,Laptop,97,4,3,0,397,86.9
+D928E24C,2025-10-25,Chennai-Delhi,GlobalParts Ltd,Keyboard,86,6,6,0,919,41.8
+0E2066DB,2026-05-10,Mumbai-Chennai,PrimeParts,Webcam,46,3,8,1,528,91.3
+1E0F91AF,2025-09-20,Delhi-Bangalore,PrimeParts,Scanner,9,7,9,1,402,89.2
+ABE688AC,2025-06-15,Delhi-Bangalore,GlobalParts Ltd,Headphones,22,2,4,1,1744,72.2
+90BAE770,2025-12-22,Delhi-Bangalore,PrimeParts,USB Hub,47,7,6,0,1629,75.4
+8C572749,2026-03-23,Mumbai-Delhi,GlobalParts Ltd,Webcam,49,5,8,1,1068,52.9
+5A69F4C8,2026-05-07,Mumbai-Delhi,FastShip Inc,Monitor,60,3,4,1,425,71.2
+13349D37,2026-01-20,Mumbai-Chennai,FastShip Inc,Printer,93,5,10,1,283,44.9
+392736E6,2025-10-14,Bangalore-Hyderabad,FastShip Inc,USB Hub,77,5,4,0,1707,58.7
+D65D6F3E,2026-03-03,Chennai-Delhi,ReliSource,Headphones,55,5,5,0,586,91.4
+D773E4FC,2025-07-24,Mumbai-Chennai,GlobalParts Ltd,Laptop,87,5,8,1,1206,80.3
+26465AF7,2026-04-26,Chennai-Delhi,TechSupply Co,Monitor,19,5,6,1,1008,64.0
+837497FB,2025-12-03,Delhi-Bangalore,TechSupply Co,Webcam,26,6,5,0,893,52.0
+A62D9D0C,2025-11-17,Delhi-Bangalore,ReliSource,USB Hub,36,5,4,0,1766,82.8
+9809BC9C,2025-07-31,Mumbai-Chennai,ReliSource,Webcam,61,6,8,1,1565,76.2
+A0E3EEF8,2025-06-28,Chennai-Delhi,FastShip Inc,Keyboard,99,5,6,1,1131,46.5
+7B417BAC,2026-01-31,Bangalore-Hyderabad,GlobalParts Ltd,Keyboard,4,4,5,1,403,84.3
+410CC6EB,2025-12-02,Mumbai-Delhi,GlobalParts Ltd,Desk Chair,78,2,3,1,1591,59.6
+2BFEB563,2025-06-01,Chennai-Delhi,TechSupply Co,Monitor,85,4,6,1,1739,71.2
+43402853,2025-11-17,Bangalore-Hyderabad,GlobalParts Ltd,Headphones,85,5,10,1,1219,69.4
+6D0A5800,2026-01-01,Mumbai-Chennai,PrimeParts,Printer,3,4,6,1,1764,41.9
+58202B5D,2026-04-04,Bangalore-Hyderabad,ReliSource,Webcam,49,5,4,0,1106,67.6
+91655F91,2025-06-09,Chennai-Delhi,FastShip Inc,Keyboard,63,2,2,0,1082,48.1
+62F420FB,2025-11-11,Bangalore-Hyderabad,TechSupply Co,Scanner,87,7,8,1,1204,79.6
+DB8E70D3,2026-01-31,Chennai-Delhi,ReliSource,USB Hub,72,7,9,1,1949,49.4
+814C44FD,2025-12-15,Mumbai-Chennai,ReliSource,Scanner,49,2,3,1,1463,80.6
+AE26A9AE,2026-01-08,Mumbai-Delhi,TechSupply Co,Scanner,6,4,4,0,462,90.2
+77D230E7,2026-04-19,Chennai-Delhi,TechSupply Co,Webcam,49,4,9,1,399,65.7
+5F195682,2026-01-09,Mumbai-Chennai,TechSupply Co,Mouse,32,4,5,1,680,78.9
+EB9C3A94,2026-03-11,Mumbai-Delhi,FastShip Inc,Monitor,44,6,5,0,547,41.2
+5934C7B8,2026-01-22,Bangalore-Hyderabad,ReliSource,Scanner,66,4,3,0,1062,56.0
+4E0F6369,2026-02-17,Chennai-Delhi,TechSupply Co,Webcam,49,7,8,1,1368,63.4
+F4844433,2025-09-18,Bangalore-Hyderabad,TechSupply Co,Mouse,44,6,5,0,1217,70.2
+AF0C0804,2025-08-15,Delhi-Bangalore,PrimeParts,Headphones,47,7,7,0,1092,52.1
+1CE3F987,2025-09-20,Mumbai-Delhi,PrimeParts,Mouse,37,7,12,1,743,42.9
+41611D85,2025-09-07,Delhi-Bangalore,PrimeParts,Monitor,92,6,7,1,1928,74.7
+23D860CD,2025-09-13,Mumbai-Chennai,TechSupply Co,Scanner,68,6,6,0,1173,65.6
+795A96A4,2025-09-18,Mumbai-Delhi,FastShip Inc,Printer,39,4,9,1,1086,79.8
+2EFD4848,2025-12-15,Bangalore-Hyderabad,ReliSource,Headphones,80,4,4,0,1255,67.2
+B088E69F,2025-11-07,Mumbai-Delhi,PrimeParts,Keyboard,74,6,6,0,1222,52.8
+60F57A69,2025-09-18,Mumbai-Chennai,PrimeParts,Scanner,99,7,8,1,1088,96.1
+676125E3,2026-01-31,Mumbai-Delhi,PrimeParts,Mouse,47,7,10,1,1147,48.9
+709A3036,2025-06-21,Mumbai-Chennai,ReliSource,Desk Chair,41,3,6,1,1961,89.8
+BEA9D623,2025-06-14,Delhi-Bangalore,ReliSource,Headphones,37,2,5,1,1523,49.6
+C3CB838C,2025-11-15,Delhi-Bangalore,ReliSource,Mouse,15,7,9,1,507,51.5
+74EA4C7E,2025-06-14,Mumbai-Chennai,ReliSource,USB Hub,72,3,8,1,1093,65.3
+99A0C9E8,2026-03-29,Delhi-Bangalore,FastShip Inc,Keyboard,4,2,2,0,729,87.4
+65783B49,2025-11-21,Chennai-Delhi,GlobalParts Ltd,Laptop,93,4,7,1,1195,86.9
+43699B19,2025-07-09,Mumbai-Delhi,FastShip Inc,Scanner,39,2,7,1,1975,43.8
+88D00972,2025-10-28,Mumbai-Delhi,ReliSource,Keyboard,31,5,5,0,429,74.3
+E3654ED3,2025-07-08,Chennai-Delhi,PrimeParts,Printer,33,6,5,0,1216,93.1
+BD8E25F8,2025-12-13,Mumbai-Delhi,FastShip Inc,Webcam,75,3,5,1,1709,63.4
+F0A02BD1,2025-09-06,Delhi-Bangalore,ReliSource,Mouse,19,7,10,1,418,50.5
+9B34C8F1,2025-05-25,Bangalore-Hyderabad,FastShip Inc,Scanner,8,4,5,1,1204,72.0
+577F2E5B,2026-04-23,Mumbai-Chennai,PrimeParts,Desk Chair,61,7,6,0,1598,54.8
+32B2185B,2026-02-16,Delhi-Bangalore,FastShip Inc,USB Hub,92,4,9,1,953,89.3
+33422B0F,2025-10-10,Chennai-Delhi,TechSupply Co,Laptop,89,2,5,1,1815,80.3
+E542C7C8,2025-11-29,Bangalore-Hyderabad,FastShip Inc,Webcam,88,4,6,1,449,72.1
+B32A9B67,2026-04-24,Bangalore-Hyderabad,ReliSource,Laptop,51,3,8,1,723,58.1
+D9DF58A6,2025-07-28,Delhi-Bangalore,GlobalParts Ltd,USB Hub,81,3,3,0,849,92.8
+68407023,2026-02-17,Mumbai-Delhi,FastShip Inc,Monitor,100,7,8,1,1206,68.3
+2F7DD16D,2025-08-30,Mumbai-Chennai,ReliSource,Monitor,21,5,10,1,1630,55.7
+C2A09C98,2026-04-11,Bangalore-Hyderabad,PrimeParts,Printer,95,2,2,0,869,67.2
+8C91B8B3,2025-10-30,Mumbai-Delhi,GlobalParts Ltd,USB Hub,83,2,7,1,478,40.2
+B2CB7316,2026-03-01,Mumbai-Chennai,FastShip Inc,Scanner,11,3,6,1,426,49.5
+98FD8DD0,2025-07-27,Delhi-Bangalore,PrimeParts,Desk Chair,41,6,9,1,1124,68.7
+4991C8D4,2025-10-19,Mumbai-Chennai,GlobalParts Ltd,Scanner,42,7,7,0,1837,56.9
+EDC5AD84,2026-01-12,Mumbai-Chennai,GlobalParts Ltd,Desk Chair,49,2,3,1,1909,93.1
+945D6BA4,2025-06-18,Mumbai-Delhi,PrimeParts,Scanner,81,3,2,0,668,94.4
+B69E6F1A,2025-06-29,Mumbai-Chennai,GlobalParts Ltd,Laptop,52,5,5,0,1465,65.7
+176995B8,2025-12-16,Mumbai-Delhi,FastShip Inc,Keyboard,73,4,4,0,440,40.8
+82C22E1C,2026-04-07,Bangalore-Hyderabad,ReliSource,Monitor,29,6,7,1,1661,52.2
+ADBDA098,2026-05-10,Bangalore-Hyderabad,ReliSource,Keyboard,56,4,4,0,1953,52.4
+0D18921B,2025-11-03,Mumbai-Chennai,GlobalParts Ltd,Desk Chair,24,3,8,1,1036,87.5
+F8ACD262,2025-11-18,Mumbai-Chennai,GlobalParts Ltd,Scanner,58,2,2,0,708,62.2
+0BF66134,2025-11-12,Bangalore-Hyderabad,TechSupply Co,Laptop,61,7,10,1,472,92.3
+A2292748,2025-07-02,Delhi-Bangalore,ReliSource,Desk Chair,95,7,8,1,1423,55.4
+6B794E4A,2026-05-11,Mumbai-Delhi,TechSupply Co,Webcam,31,2,4,1,1164,94.5
+27E7C094,2026-04-10,Chennai-Delhi,TechSupply Co,Laptop,33,6,9,1,1233,77.2
+CDC34F00,2026-02-26,Mumbai-Chennai,GlobalParts Ltd,Printer,6,4,5,1,1388,50.8
+6F8E8B6F,2025-08-03,Bangalore-Hyderabad,FastShip Inc,USB Hub,17,3,5,1,383,59.0
+EF8FB65F,2025-08-27,Delhi-Bangalore,FastShip Inc,Monitor,41,6,7,1,290,98.7
+51213627,2025-11-03,Mumbai-Chennai,FastShip Inc,Desk Chair,37,5,10,1,1995,55.8
+681C3931,2025-08-02,Mumbai-Chennai,ReliSource,Keyboard,41,4,6,1,1709,99.7
+A226EB5B,2025-10-21,Bangalore-Hyderabad,TechSupply Co,Mouse,20,3,5,1,311,53.8
+1AD68DAA,2025-05-22,Mumbai-Chennai,GlobalParts Ltd,USB Hub,56,2,3,1,437,99.7
+1C731157,2025-06-15,Bangalore-Hyderabad,FastShip Inc,Printer,63,5,4,0,1137,69.6
+A3E878B0,2026-01-03,Delhi-Bangalore,TechSupply Co,Webcam,12,7,12,1,617,92.1
+C8B1E081,2026-03-25,Delhi-Bangalore,PrimeParts,Headphones,73,3,8,1,1558,75.1
+357F825D,2026-01-24,Chennai-Delhi,PrimeParts,Keyboard,54,6,5,0,357,54.8
+99C77D54,2025-09-06,Mumbai-Delhi,FastShip Inc,Laptop,37,5,8,1,1595,98.9
+36859983,2025-06-09,Mumbai-Chennai,PrimeParts,Monitor,42,2,3,1,514,41.7
+B74514C0,2025-05-27,Bangalore-Hyderabad,ReliSource,Headphones,77,5,10,1,1547,40.3
+D6D76BCE,2026-02-09,Chennai-Delhi,ReliSource,Webcam,94,2,5,1,1703,94.4
+71B67E86,2025-09-14,Delhi-Bangalore,TechSupply Co,Headphones,42,6,6,0,1834,43.3
+39C28419,2025-09-12,Chennai-Delhi,ReliSource,Monitor,52,2,4,1,722,50.7
+7890EC8B,2025-07-23,Mumbai-Delhi,GlobalParts Ltd,Keyboard,50,5,4,0,1796,64.1
+4212AC36,2026-02-15,Delhi-Bangalore,TechSupply Co,Headphones,63,7,12,1,1840,65.9
+664ADE50,2025-10-01,Chennai-Delhi,GlobalParts Ltd,Webcam,86,4,7,1,396,89.9
+155C9AC8,2025-06-26,Bangalore-Hyderabad,ReliSource,Desk Chair,61,6,6,0,749,73.8
+441CBBB5,2026-04-18,Bangalore-Hyderabad,FastShip Inc,Scanner,24,5,4,0,1089,77.8
+AC24C0F9,2026-03-08,Chennai-Delhi,FastShip Inc,USB Hub,87,2,1,0,659,78.9
+4A07D933,2025-08-25,Bangalore-Hyderabad,PrimeParts,Printer,11,7,7,0,795,68.1
+7060C3E5,2025-08-12,Bangalore-Hyderabad,FastShip Inc,Keyboard,17,2,7,1,1601,94.2
+FF4CECDA,2026-02-10,Bangalore-Hyderabad,FastShip Inc,Scanner,7,3,5,1,1328,44.6
+FAA6780E,2026-04-14,Mumbai-Delhi,PrimeParts,Desk Chair,53,2,4,1,393,67.9
+A101FC83,2025-08-24,Mumbai-Chennai,FastShip Inc,Headphones,75,7,9,1,367,86.1
+CFD13020,2025-10-09,Bangalore-Hyderabad,GlobalParts Ltd,Keyboard,51,2,1,0,292,45.0
+A0767E72,2025-06-01,Mumbai-Chennai,PrimeParts,USB Hub,97,7,7,0,1572,67.0
+C33F2F56,2026-03-24,Delhi-Bangalore,GlobalParts Ltd,Keyboard,11,4,4,0,1729,98.9
+E145B327,2025-08-09,Mumbai-Delhi,ReliSource,Printer,3,4,9,1,211,63.7
+67E7558B,2025-10-23,Bangalore-Hyderabad,ReliSource,Desk Chair,85,2,2,0,1724,76.1
+1D2D04D0,2025-12-30,Chennai-Delhi,PrimeParts,Webcam,89,5,5,0,1579,97.8
+4292C22B,2025-09-22,Mumbai-Chennai,TechSupply Co,Keyboard,18,7,8,1,228,51.4
+38B72A90,2025-05-20,Delhi-Bangalore,TechSupply Co,Mouse,62,2,5,1,1528,48.7
+809D26D1,2025-07-20,Chennai-Delhi,GlobalParts Ltd,Monitor,39,3,4,1,1776,67.8
+28F54215,2025-09-20,Mumbai-Delhi,TechSupply Co,Keyboard,20,5,6,1,1713,82.2
+E7B40EB9,2026-03-01,Mumbai-Delhi,ReliSource,Scanner,32,5,6,1,612,57.7
+A0306066,2025-10-03,Mumbai-Chennai,TechSupply Co,Monitor,81,5,4,0,1935,82.8
+B88B1C61,2026-03-20,Bangalore-Hyderabad,PrimeParts,Scanner,94,5,10,1,1335,99.9
+D03B8293,2025-07-08,Bangalore-Hyderabad,ReliSource,Printer,76,2,3,1,1684,76.7
+4694D638,2025-12-11,Bangalore-Hyderabad,GlobalParts Ltd,Laptop,68,7,12,1,238,65.3
+3D240848,2026-01-28,Mumbai-Delhi,FastShip Inc,Desk Chair,61,4,6,1,439,69.7
+6ABEEE4A,2025-07-20,Bangalore-Hyderabad,ReliSource,Laptop,21,7,7,0,789,83.6
+03C3A2F0,2025-12-04,Bangalore-Hyderabad,GlobalParts Ltd,Printer,29,5,5,0,1403,94.5
+BA838A46,2026-02-19,Bangalore-Hyderabad,GlobalParts Ltd,Headphones,93,4,6,1,1656,63.4
+C27B73F4,2025-07-17,Mumbai-Chennai,ReliSource,Keyboard,80,5,10,1,624,56.9
+125589C8,2025-08-23,Bangalore-Hyderabad,GlobalParts Ltd,Keyboard,26,7,6,0,520,76.3
+F9C42DE9,2026-03-16,Bangalore-Hyderabad,ReliSource,Headphones,31,2,7,1,628,73.4
+F68FC122,2026-04-16,Mumbai-Chennai,FastShip Inc,Keyboard,23,2,2,0,1895,91.6
+1C9C2097,2025-07-26,Mumbai-Delhi,FastShip Inc,Desk Chair,15,6,5,0,1464,53.6
+7B1A2318,2025-10-01,Bangalore-Hyderabad,FastShip Inc,Webcam,46,6,6,0,1775,42.8
+845493C0,2026-03-17,Delhi-Bangalore,PrimeParts,Scanner,86,6,6,0,413,82.4
+A91EDA5E,2026-02-23,Bangalore-Hyderabad,TechSupply Co,Monitor,79,5,10,1,1448,86.9
+D68D09E3,2026-02-18,Chennai-Delhi,TechSupply Co,Printer,14,2,7,1,542,77.8
+DEFB26BB,2025-10-17,Delhi-Bangalore,FastShip Inc,USB Hub,98,3,3,0,1236,69.9
+73919168,2025-12-26,Mumbai-Chennai,FastShip Inc,Keyboard,16,2,2,0,1937,52.1
+0FACFAD4,2026-02-11,Mumbai-Delhi,GlobalParts Ltd,USB Hub,44,5,10,1,787,70.3
+2D0FAE5B,2026-02-25,Mumbai-Chennai,ReliSource,Webcam,81,2,2,0,1561,54.7
+D55DBF35,2026-03-21,Delhi-Bangalore,GlobalParts Ltd,Desk Chair,53,6,7,1,1038,93.9
+55524987,2025-11-04,Mumbai-Chennai,TechSupply Co,USB Hub,19,6,11,1,1777,40.6
+276C0D26,2025-12-12,Mumbai-Delhi,FastShip Inc,Webcam,52,6,5,0,1781,49.9
+F8C1CEEA,2026-04-09,Mumbai-Delhi,GlobalParts Ltd,Scanner,8,2,3,1,1493,98.8
+F0259DE4,2026-04-22,Mumbai-Chennai,ReliSource,Desk Chair,88,7,9,1,1635,73.2
+799A4176,2026-03-21,Mumbai-Chennai,FastShip Inc,Laptop,36,4,7,1,1280,76.6
+0F88B7FC,2025-06-08,Bangalore-Hyderabad,ReliSource,Mouse,70,3,6,1,1478,87.3
+350E97D6,2025-11-30,Mumbai-Chennai,ReliSource,Mouse,39,7,8,1,372,42.2
+B9AFA60C,2026-01-29,Delhi-Bangalore,PrimeParts,Printer,37,4,5,1,637,45.6
+F9D1FE5A,2025-10-19,Chennai-Delhi,FastShip Inc,Keyboard,3,6,6,0,257,93.4
+F7045624,2026-03-20,Mumbai-Chennai,GlobalParts Ltd,Headphones,93,6,8,1,1065,99.2
+EEF18581,2025-11-01,Mumbai-Delhi,FastShip Inc,Headphones,81,2,5,1,1239,61.3
+508BD920,2026-01-25,Mumbai-Delhi,ReliSource,Headphones,74,2,7,1,1709,40.3
+DA7F8D08,2026-01-22,Chennai-Delhi,PrimeParts,Printer,77,4,4,0,678,61.0
+90BB5B7A,2025-07-07,Chennai-Delhi,GlobalParts Ltd,Desk Chair,67,4,7,1,1710,54.9
+7B937A66,2025-09-01,Chennai-Delhi,GlobalParts Ltd,Webcam,59,4,6,1,400,48.8
+0567E106,2026-02-19,Bangalore-Hyderabad,TechSupply Co,Monitor,8,5,10,1,1070,93.3
+4246A237,2026-04-11,Bangalore-Hyderabad,TechSupply Co,Webcam,87,5,5,0,1277,64.2
+E7D24D68,2025-08-12,Bangalore-Hyderabad,FastShip Inc,Scanner,64,6,8,1,1503,65.4
+A3FB7C68,2026-04-20,Bangalore-Hyderabad,ReliSource,Keyboard,19,5,8,1,1235,47.6
+69CC6EEE,2025-08-29,Delhi-Bangalore,PrimeParts,Printer,16,7,8,1,1622,52.8
+CBD2EC3C,2026-01-24,Delhi-Bangalore,PrimeParts,Webcam,16,5,4,0,1432,91.1
+0D24AD44,2026-04-11,Mumbai-Chennai,PrimeParts,Headphones,6,2,1,0,1270,49.2
+D89AC5D4,2025-07-11,Mumbai-Chennai,FastShip Inc,Headphones,63,4,4,0,257,87.5
+9B7AA56A,2026-02-13,Chennai-Delhi,ReliSource,Laptop,40,3,8,1,780,52.9
+519926D6,2025-12-02,Mumbai-Delhi,TechSupply Co,Printer,45,7,8,1,338,92.2
+0BCFB5CF,2025-12-25,Chennai-Delhi,FastShip Inc,Scanner,58,5,6,1,891,86.9
+693CEBE9,2026-04-28,Chennai-Delhi,GlobalParts Ltd,Keyboard,65,5,10,1,1503,67.7
+EF50FCCB,2025-07-29,Bangalore-Hyderabad,GlobalParts Ltd,Webcam,12,5,8,1,1838,77.5
+82E6A395,2025-08-27,Bangalore-Hyderabad,GlobalParts Ltd,Desk Chair,44,6,7,1,1307,42.7
+8FB3EE71,2025-10-26,Mumbai-Chennai,TechSupply Co,Keyboard,91,7,8,1,250,74.3
+BE5862BF,2025-07-28,Chennai-Delhi,TechSupply Co,Printer,11,7,7,0,594,97.3
+40D6CD9B,2026-02-07,Mumbai-Delhi,PrimeParts,Printer,25,6,8,1,1737,68.6
+AC1417F0,2025-09-23,Chennai-Delhi,GlobalParts Ltd,Laptop,36,2,1,0,1811,52.3
+E263BDAE,2026-01-28,Chennai-Delhi,ReliSource,Monitor,69,7,12,1,1442,59.2
+2DC422CB,2025-07-28,Bangalore-Hyderabad,TechSupply Co,Webcam,56,6,5,0,569,64.9
+654737BD,2026-01-10,Bangalore-Hyderabad,FastShip Inc,Monitor,15,6,6,0,403,72.5
+587A7B1C,2025-05-29,Delhi-Bangalore,FastShip Inc,Monitor,20,4,4,0,828,97.1
+26905DD6,2026-03-08,Mumbai-Delhi,PrimeParts,Webcam,24,7,7,0,255,82.8
+CC6D7BE9,2025-10-28,Mumbai-Delhi,FastShip Inc,Keyboard,53,4,5,1,863,55.5
+0FEEEA3F,2026-02-03,Delhi-Bangalore,GlobalParts Ltd,Scanner,76,2,1,0,684,69.6
+D158149C,2025-07-31,Mumbai-Delhi,FastShip Inc,Laptop,41,6,7,1,1151,73.2
+8525B754,2026-05-16,Mumbai-Delhi,ReliSource,Mouse,3,2,3,1,751,73.2
+A332BFA1,2026-01-04,Mumbai-Delhi,GlobalParts Ltd,Printer,84,6,9,1,1808,47.5
+E52BC329,2025-10-23,Bangalore-Hyderabad,TechSupply Co,Printer,27,6,7,1,1803,98.1
+B8EBEC0F,2025-05-28,Delhi-Bangalore,GlobalParts Ltd,Printer,55,4,6,1,1336,67.1
+CB36CE3D,2026-05-14,Bangalore-Hyderabad,PrimeParts,Headphones,84,2,7,1,542,40.0
+6873FCB3,2026-03-09,Chennai-Delhi,FastShip Inc,Desk Chair,45,5,5,0,1925,77.9
+A72B7F17,2025-09-13,Chennai-Delhi,FastShip Inc,Laptop,21,6,11,1,1713,72.0
+379C6FA1,2026-04-29,Mumbai-Delhi,ReliSource,Monitor,18,2,2,0,1684,73.4
+7C40D8EE,2026-03-02,Delhi-Bangalore,PrimeParts,Printer,41,4,5,1,1596,96.7
+C7E6D789,2026-01-06,Bangalore-Hyderabad,FastShip Inc,Mouse,85,7,7,0,858,60.5
+DC64E6C7,2025-12-16,Mumbai-Chennai,TechSupply Co,Keyboard,83,5,7,1,204,76.5
+918F21A0,2025-06-18,Delhi-Bangalore,ReliSource,Printer,90,2,1,0,1640,69.3
+2F1C03D1,2026-04-14,Mumbai-Delhi,TechSupply Co,Printer,4,5,7,1,1904,89.0
+B53DD318,2026-02-05,Mumbai-Delhi,FastShip Inc,Desk Chair,77,5,8,1,933,63.2
+B8EB1556,2025-06-28,Mumbai-Delhi,ReliSource,Webcam,25,7,6,0,1110,40.6
+4FBC1CB6,2025-10-24,Mumbai-Chennai,FastShip Inc,Mouse,12,7,6,0,1871,76.8
+89A764B7,2025-11-02,Delhi-Bangalore,GlobalParts Ltd,USB Hub,47,4,9,1,275,56.8
+BA269944,2026-03-25,Chennai-Delhi,GlobalParts Ltd,Laptop,26,7,10,1,1881,78.3
+663BF736,2026-03-29,Mumbai-Chennai,PrimeParts,Printer,64,2,7,1,549,73.1
+F9C0EF8A,2025-06-27,Chennai-Delhi,PrimeParts,Scanner,23,7,10,1,333,75.3
+BF88D3FB,2026-01-02,Delhi-Bangalore,FastShip Inc,Scanner,30,7,6,0,1271,83.7
+E5835EA2,2025-08-27,Mumbai-Delhi,PrimeParts,Scanner,33,4,4,0,1594,73.6
+A6356377,2025-09-03,Bangalore-Hyderabad,TechSupply Co,Webcam,56,5,4,0,1929,99.7
+AF751403,2025-12-29,Chennai-Delhi,ReliSource,USB Hub,47,4,3,0,1259,85.5
+496B14A3,2025-10-27,Mumbai-Delhi,FastShip Inc,Desk Chair,69,7,7,0,1119,59.0
+C9109E35,2025-09-05,Mumbai-Chennai,TechSupply Co,Scanner,4,5,5,0,1710,53.5
+C1C9ED5F,2026-03-16,Mumbai-Delhi,GlobalParts Ltd,Mouse,22,7,8,1,874,58.6
+37617991,2025-08-05,Mumbai-Delhi,TechSupply Co,USB Hub,56,7,10,1,1854,41.4
+1EF2D480,2026-01-05,Mumbai-Chennai,GlobalParts Ltd,Monitor,61,7,7,0,688,97.5
+E93F57B5,2026-01-24,Mumbai-Chennai,PrimeParts,Mouse,10,2,7,1,1788,76.0
+2DA86F75,2025-08-26,Mumbai-Delhi,ReliSource,Scanner,16,5,10,1,375,98.5
+3E089089,2026-02-26,Mumbai-Chennai,TechSupply Co,Keyboard,8,2,3,1,1843,66.5
+FED280D5,2026-03-26,Bangalore-Hyderabad,TechSupply Co,Monitor,87,4,6,1,314,73.6
+976504D9,2025-12-18,Bangalore-Hyderabad,ReliSource,Monitor,80,4,9,1,1740,64.7
+4571A955,2025-08-08,Chennai-Delhi,TechSupply Co,USB Hub,50,6,11,1,1150,87.7
+6C7247BC,2025-07-07,Mumbai-Delhi,FastShip Inc,Laptop,59,6,8,1,1259,59.7
+AAB72B93,2025-12-23,Mumbai-Delhi,TechSupply Co,Scanner,92,3,2,0,338,75.6
+29A0E9CC,2026-02-21,Delhi-Bangalore,PrimeParts,Headphones,46,3,5,1,1062,68.9
+30FA8BB3,2026-04-10,Delhi-Bangalore,GlobalParts Ltd,Keyboard,6,6,7,1,323,47.7
+473D2C5A,2025-07-08,Chennai-Delhi,FastShip Inc,Headphones,75,6,7,1,1308,86.5
+898B7C81,2025-08-28,Mumbai-Chennai,PrimeParts,Webcam,38,3,4,1,955,98.2
+092F40C9,2026-05-16,Delhi-Bangalore,TechSupply Co,Mouse,65,6,8,1,1877,90.1
+30AFE83C,2025-12-24,Mumbai-Chennai,GlobalParts Ltd,Mouse,82,2,3,1,612,87.1
+36A7B33E,2025-07-28,Bangalore-Hyderabad,ReliSource,Scanner,89,4,4,0,878,91.1
+EEAF3E41,2026-04-17,Chennai-Delhi,FastShip Inc,Desk Chair,43,6,6,0,532,46.3
+E1A93557,2025-07-31,Delhi-Bangalore,TechSupply Co,Mouse,89,2,3,1,671,68.0
+8E9A60BC,2026-01-05,Bangalore-Hyderabad,FastShip Inc,Desk Chair,27,3,3,0,1019,51.1
+128631BE,2026-02-01,Mumbai-Delhi,TechSupply Co,Webcam,4,2,2,0,1336,46.9
+76E2166E,2025-07-10,Delhi-Bangalore,PrimeParts,Webcam,6,4,5,1,260,51.9
+D7CE6C5C,2026-02-13,Delhi-Bangalore,FastShip Inc,Keyboard,44,4,4,0,1935,73.3
+75E947DB,2026-03-24,Mumbai-Delhi,GlobalParts Ltd,Headphones,13,3,3,0,242,89.9
+8B36FD51,2025-11-01,Mumbai-Delhi,FastShip Inc,Mouse,40,3,4,1,1134,54.4
+6C1247AA,2025-07-16,Delhi-Bangalore,PrimeParts,Scanner,56,4,7,1,1998,82.7
+6809ED43,2026-01-31,Delhi-Bangalore,GlobalParts Ltd,Mouse,69,2,2,0,974,81.7
+EF11AEA6,2025-10-16,Bangalore-Hyderabad,GlobalParts Ltd,Laptop,98,4,6,1,1461,75.2
+A6ABA496,2025-08-02,Delhi-Bangalore,FastShip Inc,Mouse,7,6,6,0,1489,87.7
+2FC18D8B,2025-06-30,Chennai-Delhi,PrimeParts,USB Hub,27,3,8,1,1689,44.9
+0B5FA1A6,2025-06-04,Chennai-Delhi,TechSupply Co,Keyboard,66,5,10,1,994,85.1
+D4978BC0,2025-10-29,Chennai-Delhi,FastShip Inc,USB Hub,67,7,12,1,1150,50.7
+75A272B4,2026-01-23,Chennai-Delhi,ReliSource,USB Hub,61,7,7,0,749,74.9
+0218024B,2025-10-02,Chennai-Delhi,TechSupply Co,Mouse,29,7,12,1,615,67.1
+BB3934A3,2025-12-14,Delhi-Bangalore,FastShip Inc,Desk Chair,49,3,4,1,1370,49.4
+693B4693,2026-03-18,Chennai-Delhi,TechSupply Co,Keyboard,97,4,4,0,372,57.7
+0061F9FA,2026-05-11,Delhi-Bangalore,PrimeParts,Laptop,60,6,6,0,1249,77.3
+F956FF3F,2026-02-14,Bangalore-Hyderabad,ReliSource,Desk Chair,48,5,6,1,1847,69.9
+7A9B1C4C,2026-04-27,Mumbai-Delhi,GlobalParts Ltd,USB Hub,30,4,5,1,743,78.7
+C4D76F83,2026-02-21,Mumbai-Chennai,PrimeParts,Printer,70,4,3,0,1518,44.7
+00AF23D9,2025-11-30,Mumbai-Delhi,TechSupply Co,Monitor,47,4,4,0,278,72.8
+9A530556,2025-11-07,Mumbai-Chennai,FastShip Inc,Headphones,96,4,4,0,1870,86.1
+0B72A61B,2026-04-29,Chennai-Delhi,GlobalParts Ltd,Printer,34,4,4,0,217,86.2
+F0FB1C10,2025-07-07,Mumbai-Chennai,ReliSource,Desk Chair,75,4,9,1,1751,79.3
+44D73BF0,2026-02-10,Chennai-Delhi,GlobalParts Ltd,Desk Chair,30,5,8,1,664,83.4
+F742066A,2025-07-21,Delhi-Bangalore,PrimeParts,Scanner,71,3,4,1,1751,68.1
+F035A8CC,2025-12-29,Mumbai-Delhi,FastShip Inc,Mouse,55,5,5,0,1777,96.5
+F2FBA5FA,2025-06-26,Bangalore-Hyderabad,ReliSource,Printer,4,5,5,0,967,48.3
+2ADBD074,2025-12-16,Mumbai-Delhi,ReliSource,Webcam,44,3,3,0,661,65.1
+9E2648D3,2025-10-06,Bangalore-Hyderabad,PrimeParts,Headphones,42,7,12,1,1402,41.4
+25E70F71,2026-05-17,Delhi-Bangalore,FastShip Inc,Scanner,81,2,2,0,1836,76.2
+8C5A0602,2025-12-15,Bangalore-Hyderabad,ReliSource,Mouse,51,6,8,1,330,72.1
+11DBCF05,2025-11-24,Mumbai-Delhi,FastShip Inc,Scanner,58,3,4,1,1508,93.7
+921BB24F,2026-05-09,Mumbai-Delhi,PrimeParts,Keyboard,5,2,2,0,1892,81.3
+F3B72BEC,2026-04-14,Delhi-Bangalore,GlobalParts Ltd,Monitor,50,5,4,0,781,52.4
+3D78F9A5,2025-06-26,Chennai-Delhi,TechSupply Co,USB Hub,8,4,7,1,954,71.1
+8F4EB031,2026-01-11,Bangalore-Hyderabad,ReliSource,Keyboard,15,3,3,0,464,72.2
+AD2F927D,2026-02-23,Mumbai-Delhi,ReliSource,Mouse,17,5,8,1,1982,52.3
+2BDE702E,2026-02-23,Bangalore-Hyderabad,GlobalParts Ltd,Scanner,74,5,10,1,835,75.2
+0A59A69A,2026-05-11,Bangalore-Hyderabad,FastShip Inc,Mouse,1,6,9,1,492,66.7
+D64DF476,2025-10-30,Delhi-Bangalore,PrimeParts,Webcam,73,5,7,1,2000,69.5
+67086B21,2025-10-26,Mumbai-Delhi,TechSupply Co,Headphones,83,5,7,1,1134,60.8
+BC69EA90,2026-01-15,Mumbai-Chennai,ReliSource,Scanner,23,7,12,1,1050,54.9
+D5E7FB2C,2025-10-23,Bangalore-Hyderabad,ReliSource,Desk Chair,85,6,9,1,575,81.9
+3B1E055E,2025-05-26,Mumbai-Delhi,GlobalParts Ltd,Keyboard,36,2,3,1,1486,72.3
+C131AE9D,2026-03-15,Delhi-Bangalore,ReliSource,Desk Chair,98,7,6,0,1332,47.3
+0EEAF627,2025-08-24,Mumbai-Delhi,PrimeParts,Webcam,53,4,3,0,1123,49.9
+A04690C7,2026-03-27,Mumbai-Delhi,ReliSource,Laptop,10,3,5,1,1508,81.7
+38EA06BF,2025-09-15,Bangalore-Hyderabad,FastShip Inc,Desk Chair,25,7,8,1,1012,42.3
+F415932E,2025-05-17,Delhi-Bangalore,FastShip Inc,USB Hub,63,4,3,0,1144,44.1
+60CDE08F,2026-03-05,Delhi-Bangalore,ReliSource,Keyboard,61,6,9,1,1880,56.7
+886947A8,2026-01-28,Mumbai-Delhi,PrimeParts,Monitor,23,3,3,0,802,47.4
+0DE486C1,2026-01-13,Delhi-Bangalore,TechSupply Co,Laptop,87,7,8,1,759,49.2
+CE045FE7,2025-06-10,Delhi-Bangalore,TechSupply Co,Printer,28,4,4,0,1105,81.8
+813D1D06,2026-01-05,Chennai-Delhi,TechSupply Co,Desk Chair,89,7,12,1,831,66.6
+24929BA1,2025-11-30,Mumbai-Delhi,ReliSource,Mouse,32,6,5,0,967,94.5
+A3330AD3,2025-06-05,Mumbai-Delhi,ReliSource,Laptop,2,3,2,0,890,89.2
+84260906,2025-06-02,Mumbai-Delhi,GlobalParts Ltd,Monitor,86,7,10,1,543,83.4
+C74E0B87,2025-09-23,Chennai-Delhi,TechSupply Co,Webcam,42,2,3,1,1351,77.6
+7F6298A5,2025-07-25,Chennai-Delhi,ReliSource,Desk Chair,16,6,6,0,675,52.8
+B8841C9F,2025-11-27,Delhi-Bangalore,TechSupply Co,Desk Chair,84,4,4,0,847,40.7
+1B691D4E,2025-05-19,Delhi-Bangalore,TechSupply Co,Headphones,84,3,4,1,1477,62.1
+B5DAD9EA,2025-07-24,Bangalore-Hyderabad,FastShip Inc,Scanner,64,2,2,0,408,82.8
+0D503454,2026-01-29,Mumbai-Chennai,TechSupply Co,Scanner,42,6,6,0,1492,81.8
+34DBE5DF,2025-08-09,Delhi-Bangalore,FastShip Inc,Keyboard,82,7,12,1,1759,93.0
+9FDF38F6,2026-02-04,Bangalore-Hyderabad,TechSupply Co,Webcam,3,4,9,1,1446,94.7
+65B0CA8E,2025-08-24,Chennai-Delhi,GlobalParts Ltd,Printer,76,5,6,1,1643,99.3
+8CD1002B,2025-06-21,Chennai-Delhi,TechSupply Co,Headphones,31,3,2,0,1711,65.7
+ACEE8EB8,2025-10-29,Mumbai-Delhi,TechSupply Co,Keyboard,48,3,5,1,1221,57.8
+8B9DCCAC,2026-05-02,Delhi-Bangalore,TechSupply Co,Mouse,93,3,4,1,1424,99.3
+7B2F2BE0,2025-07-20,Mumbai-Chennai,GlobalParts Ltd,Headphones,41,5,8,1,1518,87.2
+77AB3374,2025-08-07,Bangalore-Hyderabad,FastShip Inc,Laptop,30,2,4,1,1934,84.0
+67C34A27,2025-08-20,Delhi-Bangalore,PrimeParts,Laptop,86,4,4,0,708,88.1
+7837C4F0,2025-06-15,Delhi-Bangalore,PrimeParts,Desk Chair,67,7,10,1,858,51.0
+D8F99CAE,2026-01-02,Mumbai-Delhi,ReliSource,Monitor,25,7,6,0,306,78.1
+919339A8,2026-02-07,Delhi-Bangalore,TechSupply Co,Keyboard,76,3,3,0,1324,89.9
+65340F7B,2025-09-22,Chennai-Delhi,TechSupply Co,Desk Chair,93,3,3,0,1156,58.7
+32150FED,2025-08-13,Delhi-Bangalore,ReliSource,Keyboard,78,7,7,0,709,58.2
+EDF5FC7B,2025-10-04,Delhi-Bangalore,FastShip Inc,USB Hub,11,6,7,1,936,63.9
+A1DCB65B,2025-05-17,Bangalore-Hyderabad,ReliSource,Printer,79,3,4,1,1705,66.0
+BC42EA95,2025-07-26,Bangalore-Hyderabad,TechSupply Co,Desk Chair,55,3,8,1,1949,45.0
+67B50E49,2026-04-01,Chennai-Delhi,GlobalParts Ltd,Printer,94,4,6,1,559,55.4
+7848AD24,2025-10-19,Bangalore-Hyderabad,FastShip Inc,Desk Chair,72,5,5,0,1441,68.9
+73030ECA,2025-09-19,Bangalore-Hyderabad,GlobalParts Ltd,Keyboard,25,4,4,0,208,40.8
+0589D2B1,2026-02-09,Mumbai-Chennai,ReliSource,Desk Chair,54,6,9,1,1008,98.2
+E8A3ADEE,2025-11-11,Bangalore-Hyderabad,FastShip Inc,Scanner,10,4,5,1,1037,93.1
+1BDB94ED,2025-08-18,Chennai-Delhi,GlobalParts Ltd,Mouse,98,2,3,1,1093,97.4
+15B70B79,2026-05-17,Chennai-Delhi,ReliSource,Webcam,90,7,7,0,318,79.1
+7C117813,2026-01-16,Delhi-Bangalore,GlobalParts Ltd,USB Hub,5,5,8,1,1865,61.7
+EB040276,2026-01-14,Mumbai-Delhi,GlobalParts Ltd,Headphones,78,7,10,1,1132,96.7
+318C6735,2026-02-27,Delhi-Bangalore,PrimeParts,Scanner,85,3,3,0,1923,49.7
+C8DF904F,2026-04-03,Mumbai-Delhi,ReliSource,Desk Chair,91,2,7,1,1400,98.4
+C8A615DB,2025-05-19,Delhi-Bangalore,ReliSource,Keyboard,55,2,4,1,717,81.5
+7CCADBFC,2025-09-21,Bangalore-Hyderabad,PrimeParts,Headphones,94,6,8,1,1042,85.1
+E153CFAB,2026-01-10,Mumbai-Delhi,TechSupply Co,Scanner,100,7,12,1,1833,60.7
+C50A1254,2026-05-09,Delhi-Bangalore,ReliSource,Headphones,1,3,3,0,544,89.0
+099D7710,2025-10-17,Mumbai-Delhi,ReliSource,Printer,54,2,1,0,1540,57.3
+6C2A5567,2025-12-07,Delhi-Bangalore,FastShip Inc,Keyboard,91,5,5,0,475,51.9
+9D5705FD,2025-10-30,Mumbai-Delhi,ReliSource,Scanner,28,3,5,1,580,52.1
+C27E3F1B,2025-05-20,Delhi-Bangalore,FastShip Inc,Desk Chair,57,7,7,0,1483,94.8
+AC9D22AB,2026-01-08,Delhi-Bangalore,TechSupply Co,Headphones,11,2,7,1,973,47.5
+9A0E1B90,2025-06-28,Mumbai-Delhi,PrimeParts,Mouse,62,2,2,0,1193,80.4
+B3EC6790,2026-04-16,Mumbai-Delhi,FastShip Inc,Laptop,86,2,1,0,1392,87.4
+161FC678,2025-07-17,Delhi-Bangalore,PrimeParts,Laptop,49,2,1,0,1434,71.2
+EAF5C586,2025-10-20,Bangalore-Hyderabad,FastShip Inc,Scanner,55,4,5,1,889,62.2
+08D59A3D,2025-05-22,Delhi-Bangalore,FastShip Inc,Desk Chair,49,4,4,0,1450,43.4
+27AF0DA0,2026-04-25,Mumbai-Chennai,TechSupply Co,Laptop,59,4,9,1,1982,81.9
+2FA096A3,2025-10-23,Delhi-Bangalore,TechSupply Co,Scanner,16,7,12,1,1979,71.8
+3C3BF04C,2025-12-05,Delhi-Bangalore,FastShip Inc,USB Hub,80,7,12,1,1605,79.5
+051E0D97,2026-03-28,Bangalore-Hyderabad,GlobalParts Ltd,Laptop,82,5,7,1,1864,59.3
+3EBEEB52,2025-11-12,Mumbai-Delhi,FastShip Inc,USB Hub,30,7,7,0,1442,69.1
+2A140F15,2025-10-25,Mumbai-Delhi,FastShip Inc,Desk Chair,61,7,9,1,1548,91.4
+36F5C948,2026-02-13,Bangalore-Hyderabad,FastShip Inc,Scanner,25,2,5,1,1658,48.6
+BB21B83B,2025-10-18,Chennai-Delhi,TechSupply Co,Keyboard,64,6,8,1,1831,45.2
+80D22D20,2025-12-20,Bangalore-Hyderabad,GlobalParts Ltd,USB Hub,15,7,9,1,1187,79.8
+6DDACBA0,2025-06-01,Delhi-Bangalore,GlobalParts Ltd,Monitor,14,3,3,0,1090,99.6
+F8BAE0C3,2025-10-08,Mumbai-Chennai,ReliSource,Headphones,29,2,2,0,1672,55.5
+075BB3B0,2025-08-04,Mumbai-Delhi,GlobalParts Ltd,Printer,82,5,8,1,1685,69.5
+6B8EB6FF,2026-02-25,Delhi-Bangalore,PrimeParts,Scanner,9,7,7,0,1518,60.6
+E83E84D0,2025-12-25,Bangalore-Hyderabad,PrimeParts,Desk Chair,30,7,10,1,657,55.5
+6395E2B3,2025-12-12,Mumbai-Delhi,TechSupply Co,Webcam,95,4,3,0,1412,96.2
+4BFF4EB3,2025-11-18,Chennai-Delhi,FastShip Inc,Keyboard,41,7,6,0,978,74.6
+911882FC,2026-02-11,Mumbai-Delhi,PrimeParts,Printer,25,2,2,0,1934,63.3
+0AA91C9B,2025-10-06,Mumbai-Chennai,GlobalParts Ltd,Printer,85,5,5,0,1432,75.4
+0CE98138,2026-05-15,Mumbai-Delhi,PrimeParts,USB Hub,41,2,3,1,496,89.0
+FC6C1BFD,2025-05-26,Delhi-Bangalore,ReliSource,USB Hub,19,4,9,1,1431,57.0
+8A8B7936,2025-08-03,Mumbai-Delhi,PrimeParts,Webcam,40,7,10,1,1228,99.4
+D6BE40D0,2025-12-02,Chennai-Delhi,ReliSource,Mouse,64,2,2,0,796,82.2
+E0FAB5DC,2025-10-18,Mumbai-Chennai,GlobalParts Ltd,Mouse,94,5,4,0,1859,53.5
+3A62AACB,2025-08-15,Delhi-Bangalore,ReliSource,Desk Chair,39,7,6,0,1869,79.6
+313B8B00,2026-02-17,Chennai-Delhi,ReliSource,Webcam,55,3,2,0,1588,68.4
+5B53C01E,2026-04-04,Bangalore-Hyderabad,ReliSource,Monitor,68,4,9,1,1688,57.0
+4C358922,2026-04-13,Chennai-Delhi,ReliSource,Monitor,17,7,7,0,862,85.1
+0243C6ED,2026-01-30,Mumbai-Delhi,FastShip Inc,USB Hub,84,6,11,1,535,74.6
+5E56DA6E,2025-08-04,Bangalore-Hyderabad,FastShip Inc,Keyboard,27,5,8,1,646,88.3
+63CBF3A5,2025-11-19,Mumbai-Delhi,FastShip Inc,Scanner,14,3,6,1,1589,87.1
+44C574C6,2025-12-19,Bangalore-Hyderabad,GlobalParts Ltd,Laptop,13,3,4,1,928,98.4
+2A24F95F,2026-02-01,Mumbai-Delhi,PrimeParts,Webcam,76,3,2,0,1088,98.2
+7E744127,2026-01-09,Bangalore-Hyderabad,GlobalParts Ltd,Laptop,16,7,10,1,693,63.8
+ABE1B998,2025-07-09,Chennai-Delhi,GlobalParts Ltd,Desk Chair,100,4,7,1,1616,99.5
+EC7CE096,2025-08-03,Mumbai-Delhi,ReliSource,Desk Chair,36,7,10,1,1495,79.2
+999F97BE,2026-04-21,Mumbai-Delhi,TechSupply Co,Monitor,16,4,3,0,1201,78.5
+2B95B6F2,2025-08-03,Mumbai-Delhi,PrimeParts,Scanner,74,6,6,0,1182,56.4
+50062CA0,2025-12-01,Chennai-Delhi,GlobalParts Ltd,Desk Chair,62,7,6,0,1520,82.2
+F44B20B1,2026-03-19,Delhi-Bangalore,TechSupply Co,Webcam,9,4,6,1,1661,94.5
+310BBDE7,2025-06-04,Bangalore-Hyderabad,TechSupply Co,Desk Chair,72,6,6,0,1874,72.2
+20BD3E31,2026-03-18,Mumbai-Delhi,PrimeParts,Scanner,69,6,7,1,1661,89.1
+FD55BE65,2025-09-01,Delhi-Bangalore,TechSupply Co,Keyboard,77,7,6,0,1623,50.8
+895A00F0,2026-02-16,Mumbai-Chennai,TechSupply Co,Laptop,17,6,7,1,1377,52.4
+BEF0C66F,2025-11-22,Chennai-Delhi,FastShip Inc,Laptop,11,3,2,0,455,70.4
+9293DCD8,2025-10-19,Delhi-Bangalore,ReliSource,Laptop,32,4,6,1,815,42.8
+300ED5FA,2025-07-01,Mumbai-Chennai,PrimeParts,USB Hub,18,6,11,1,1381,69.4
+3E99E2A4,2025-07-11,Mumbai-Chennai,PrimeParts,Printer,66,4,6,1,629,81.3
+78AF61B1,2025-09-29,Mumbai-Delhi,GlobalParts Ltd,Laptop,25,7,12,1,490,58.0
+D5926576,2025-12-12,Chennai-Delhi,PrimeParts,Mouse,76,3,3,0,935,56.6
+C8A31408,2025-08-04,Bangalore-Hyderabad,TechSupply Co,Printer,33,7,9,1,733,62.9
+A0D601AF,2025-07-02,Bangalore-Hyderabad,TechSupply Co,Headphones,87,3,4,1,1071,96.4
+1869F458,2026-04-27,Delhi-Bangalore,TechSupply Co,Headphones,82,3,5,1,1627,78.7
+F5FA2324,2025-11-19,Chennai-Delhi,PrimeParts,Scanner,21,7,7,0,1059,89.3
+D27B36B3,2026-04-27,Bangalore-Hyderabad,ReliSource,Laptop,78,4,9,1,706,44.7
+CD17F900,2026-02-03,Mumbai-Delhi,PrimeParts,Desk Chair,9,2,4,1,874,78.4
+7F934C66,2025-09-24,Mumbai-Chennai,GlobalParts Ltd,Mouse,36,4,4,0,220,45.9
+E011ED73,2025-09-15,Mumbai-Delhi,TechSupply Co,Keyboard,68,3,4,1,1691,92.5
+23048760,2025-11-23,Bangalore-Hyderabad,TechSupply Co,Printer,45,6,11,1,1634,74.3
+7B78938C,2025-10-27,Mumbai-Chennai,PrimeParts,Monitor,7,4,6,1,549,59.1
+B1E93E84,2025-09-05,Mumbai-Chennai,PrimeParts,Printer,77,5,5,0,1940,64.2
+DC700F2B,2026-03-05,Mumbai-Chennai,TechSupply Co,Printer,92,6,6,0,518,79.5
+67387424,2026-03-01,Chennai-Delhi,FastShip Inc,Laptop,93,3,4,1,1509,98.5
+3B4ED783,2026-01-23,Delhi-Bangalore,PrimeParts,Desk Chair,91,7,12,1,1137,51.0
+2E86193C,2025-12-02,Bangalore-Hyderabad,PrimeParts,Headphones,36,4,9,1,1076,71.2
+156AF567,2025-07-17,Delhi-Bangalore,FastShip Inc,Monitor,40,7,12,1,1032,86.2
+E172FFEE,2025-12-13,Mumbai-Delhi,TechSupply Co,Mouse,12,2,5,1,538,74.5
+D83287F3,2025-06-23,Mumbai-Chennai,PrimeParts,USB Hub,2,2,5,1,1068,80.6
+E5CF1A7D,2026-04-16,Bangalore-Hyderabad,ReliSource,Printer,88,7,7,0,1586,93.3
+11A97890,2026-03-31,Bangalore-Hyderabad,TechSupply Co,Scanner,25,7,6,0,1902,84.8
+7681B638,2025-07-14,Chennai-Delhi,FastShip Inc,Mouse,95,7,8,1,1554,97.1
+B89B3CD8,2025-08-26,Chennai-Delhi,TechSupply Co,Scanner,58,6,9,1,545,80.5
+6803719C,2025-11-20,Delhi-Bangalore,TechSupply Co,Webcam,18,6,6,0,1252,61.2
+D483A366,2026-05-06,Bangalore-Hyderabad,ReliSource,Keyboard,48,2,3,1,431,60.3
+509780C8,2025-05-26,Chennai-Delhi,TechSupply Co,Headphones,39,7,7,0,1189,57.6
+2E9F5169,2025-08-19,Chennai-Delhi,ReliSource,Mouse,40,3,2,0,1516,70.9
+B58DC900,2025-07-16,Chennai-Delhi,ReliSource,Laptop,46,2,3,1,212,76.9
+6C28D622,2026-01-16,Mumbai-Chennai,TechSupply Co,Laptop,45,4,4,0,1679,51.2
+42DCAF9B,2026-01-12,Mumbai-Delhi,ReliSource,USB Hub,26,4,3,0,373,71.7
+7FFDB11C,2025-11-08,Mumbai-Delhi,ReliSource,Laptop,20,3,4,1,1775,79.4
+29148E82,2026-02-07,Bangalore-Hyderabad,FastShip Inc,Headphones,47,3,4,1,1077,93.5
+DBA809FA,2025-06-28,Mumbai-Chennai,TechSupply Co,USB Hub,85,6,11,1,1919,66.4
+A16A7879,2025-07-12,Bangalore-Hyderabad,TechSupply Co,Webcam,91,3,3,0,606,46.6
+6EBBC296,2026-01-20,Delhi-Bangalore,ReliSource,Desk Chair,96,4,3,0,878,94.1
+CEBFEF0B,2025-10-13,Delhi-Bangalore,ReliSource,Headphones,16,3,6,1,1062,69.3
+A6241DA5,2025-12-12,Delhi-Bangalore,FastShip Inc,Desk Chair,65,5,10,1,1686,95.4
+12025D54,2026-01-04,Mumbai-Delhi,TechSupply Co,Laptop,17,5,5,0,518,60.6
+7C6E5929,2026-01-26,Delhi-Bangalore,TechSupply Co,Webcam,55,2,7,1,1422,84.2
+832390DA,2025-08-27,Mumbai-Chennai,FastShip Inc,USB Hub,11,5,6,1,1758,65.7
+A1649498,2025-07-18,Chennai-Delhi,GlobalParts Ltd,Mouse,36,6,6,0,1770,46.9
+FE0948D2,2026-02-18,Delhi-Bangalore,ReliSource,Mouse,61,4,7,1,1646,87.0
+294A8EF0,2025-10-03,Chennai-Delhi,PrimeParts,Keyboard,25,2,5,1,1950,75.5
+0A66E396,2025-12-22,Delhi-Bangalore,TechSupply Co,Keyboard,52,7,7,0,278,56.4
+D6914F90,2025-06-29,Bangalore-Hyderabad,TechSupply Co,Scanner,26,3,3,0,386,91.9
+46F7F1F3,2026-03-21,Chennai-Delhi,FastShip Inc,Mouse,29,5,6,1,888,65.6
+03550898,2025-11-11,Bangalore-Hyderabad,TechSupply Co,Headphones,15,2,4,1,751,61.8
+A6CBC35C,2025-07-07,Bangalore-Hyderabad,GlobalParts Ltd,Webcam,7,4,7,1,572,42.5
+F2CD23D0,2025-09-23,Mumbai-Chennai,GlobalParts Ltd,Headphones,61,2,5,1,773,94.5
+4F06554E,2026-04-12,Delhi-Bangalore,FastShip Inc,USB Hub,47,2,3,1,884,58.3
+4C151992,2026-05-08,Mumbai-Delhi,PrimeParts,Keyboard,43,2,5,1,938,84.5
+B95D7D48,2025-07-02,Chennai-Delhi,PrimeParts,Scanner,48,4,7,1,687,79.0
+4D9FEFD7,2025-08-15,Bangalore-Hyderabad,TechSupply Co,Monitor,17,3,5,1,1489,84.6
+D9C1FF11,2025-10-15,Chennai-Delhi,GlobalParts Ltd,Mouse,91,2,1,0,1112,95.5
+381D900C,2026-02-12,Chennai-Delhi,FastShip Inc,Headphones,93,2,4,1,1171,99.4
+9F265A04,2025-08-15,Delhi-Bangalore,TechSupply Co,Keyboard,25,3,5,1,1056,73.0
+D22EE5AA,2026-03-11,Chennai-Delhi,FastShip Inc,Webcam,58,4,9,1,1489,83.0
+B5F8A9BB,2025-07-27,Bangalore-Hyderabad,ReliSource,Printer,65,5,4,0,1819,41.3
+59BF9E35,2025-06-08,Delhi-Bangalore,FastShip Inc,Laptop,73,6,6,0,324,87.7
+369D0411,2025-06-19,Bangalore-Hyderabad,ReliSource,Printer,66,7,7,0,353,49.9
+5CEB6ABF,2026-03-07,Chennai-Delhi,ReliSource,Desk Chair,78,6,7,1,756,52.4
+32D9290B,2026-03-06,Chennai-Delhi,GlobalParts Ltd,Scanner,90,2,2,0,218,92.7
+7D194193,2025-08-27,Chennai-Delhi,PrimeParts,Headphones,39,6,7,1,1945,53.2
+AD06BA34,2026-04-30,Chennai-Delhi,TechSupply Co,Keyboard,29,7,7,0,293,72.0
+26131B75,2025-05-26,Delhi-Bangalore,FastShip Inc,Keyboard,35,4,3,0,1988,87.4
+C72B6D87,2026-03-19,Delhi-Bangalore,PrimeParts,Monitor,1,7,7,0,1528,60.8
+DC198566,2025-12-20,Mumbai-Chennai,TechSupply Co,Printer,34,6,6,0,1678,48.0
+31F1B36F,2025-08-24,Mumbai-Chennai,TechSupply Co,Laptop,46,6,6,0,649,83.8
+54A2D268,2025-11-30,Mumbai-Chennai,TechSupply Co,Printer,85,4,4,0,1977,86.7
+A3FE4346,2026-04-07,Bangalore-Hyderabad,FastShip Inc,Scanner,71,6,5,0,622,89.0
+9954F061,2025-12-08,Mumbai-Chennai,GlobalParts Ltd,Scanner,81,3,3,0,1854,91.5
+22205E24,2025-12-27,Bangalore-Hyderabad,GlobalParts Ltd,Desk Chair,48,5,5,0,503,94.1
+5037C5EF,2025-12-03,Delhi-Bangalore,ReliSource,Keyboard,23,2,3,1,586,74.2
+88ABA916,2026-02-18,Mumbai-Chennai,TechSupply Co,Headphones,21,7,7,0,563,89.0
+119C774F,2025-05-31,Delhi-Bangalore,TechSupply Co,Keyboard,10,7,9,1,1073,54.7
+186DCF54,2025-08-03,Mumbai-Delhi,PrimeParts,Keyboard,94,7,8,1,1736,88.5
+10BEBE8D,2025-07-23,Bangalore-Hyderabad,ReliSource,Laptop,15,6,5,0,1892,40.8
+4ED056CC,2025-08-09,Delhi-Bangalore,GlobalParts Ltd,Monitor,35,7,6,0,492,96.3
+BB534C9F,2025-06-15,Mumbai-Delhi,TechSupply Co,Printer,95,6,5,0,1875,60.3
+082E6F1D,2026-02-12,Delhi-Bangalore,GlobalParts Ltd,USB Hub,98,7,6,0,1352,93.5
+88E54823,2026-04-17,Mumbai-Chennai,ReliSource,Keyboard,32,3,3,0,314,72.6
+B0CE43AA,2025-10-03,Chennai-Delhi,TechSupply Co,Laptop,6,4,7,1,410,72.7
+A0410EFF,2025-12-05,Bangalore-Hyderabad,GlobalParts Ltd,Laptop,29,2,4,1,249,53.6
+581F1358,2026-02-09,Mumbai-Chennai,FastShip Inc,Mouse,88,5,5,0,987,81.2
+CCA26B79,2026-03-22,Mumbai-Delhi,ReliSource,Keyboard,15,7,12,1,659,46.1
+47F21E13,2025-10-15,Mumbai-Delhi,PrimeParts,Webcam,16,4,4,0,938,95.4
+F7A0DA24,2025-10-02,Chennai-Delhi,GlobalParts Ltd,Keyboard,55,2,1,0,1286,60.1
+B845AA95,2025-11-09,Bangalore-Hyderabad,GlobalParts Ltd,Headphones,80,3,6,1,1874,57.2
+7E0A02F5,2025-06-16,Bangalore-Hyderabad,FastShip Inc,Headphones,92,2,2,0,1835,44.6
+F0CCB5D0,2025-05-19,Delhi-Bangalore,GlobalParts Ltd,Webcam,19,2,7,1,999,66.8
+934D8520,2025-07-28,Mumbai-Delhi,TechSupply Co,Scanner,55,5,10,1,1688,56.7
+A7CB2F9D,2025-10-31,Delhi-Bangalore,GlobalParts Ltd,Desk Chair,46,2,2,0,853,69.7
+6A46B306,2025-10-31,Bangalore-Hyderabad,PrimeParts,Webcam,18,5,8,1,1842,96.6
+E9BC7075,2026-05-01,Bangalore-Hyderabad,PrimeParts,USB Hub,69,3,4,1,1293,69.6
+F8BD2A1D,2025-09-27,Delhi-Bangalore,ReliSource,Monitor,75,6,11,1,1664,65.3
+4B5DB685,2025-07-29,Delhi-Bangalore,TechSupply Co,Mouse,47,6,11,1,205,52.2
+812220FB,2026-03-22,Chennai-Delhi,ReliSource,Keyboard,15,2,2,0,322,94.7
+081EB7A0,2026-03-03,Delhi-Bangalore,FastShip Inc,USB Hub,19,4,9,1,1910,91.2
+4DC4D66D,2025-09-20,Delhi-Bangalore,GlobalParts Ltd,Laptop,96,5,5,0,482,47.0
+4888DA44,2026-02-16,Delhi-Bangalore,ReliSource,Laptop,90,7,10,1,1069,62.3
+A7E5226B,2025-12-13,Chennai-Delhi,TechSupply Co,USB Hub,77,7,6,0,1982,49.5
+E0644001,2025-06-01,Delhi-Bangalore,TechSupply Co,Mouse,10,3,3,0,225,74.2
+C188E804,2026-02-09,Delhi-Bangalore,ReliSource,Keyboard,96,5,5,0,1280,81.9
+401ECC94,2025-11-28,Bangalore-Hyderabad,FastShip Inc,USB Hub,83,4,5,1,1623,40.8
+047A0140,2025-07-06,Mumbai-Delhi,TechSupply Co,Scanner,97,2,2,0,555,70.2
+748A71CF,2025-09-05,Bangalore-Hyderabad,ReliSource,Printer,92,2,3,1,1898,55.5
+B9931D5B,2025-05-22,Mumbai-Chennai,GlobalParts Ltd,Desk Chair,21,6,8,1,756,98.4
+3FFAC2A1,2025-07-10,Delhi-Bangalore,GlobalParts Ltd,Desk Chair,80,6,7,1,314,53.1
+464F985D,2025-06-14,Chennai-Delhi,PrimeParts,Monitor,89,3,8,1,1159,68.6
+72D2A761,2025-05-21,Bangalore-Hyderabad,ReliSource,Keyboard,7,7,10,1,1845,62.3
+D73998FE,2025-09-22,Mumbai-Chennai,TechSupply Co,Monitor,10,5,5,0,942,76.2
+D3837C5C,2025-10-30,Delhi-Bangalore,FastShip Inc,Keyboard,70,4,3,0,418,43.9
+E06A6853,2025-08-15,Mumbai-Chennai,GlobalParts Ltd,Printer,26,6,5,0,1507,95.8
+DC6C6021,2025-11-24,Mumbai-Delhi,PrimeParts,Scanner,6,3,3,0,1354,99.2
+C8085590,2025-06-03,Mumbai-Delhi,FastShip Inc,Monitor,40,5,4,0,217,98.8
+B171CE29,2025-06-14,Chennai-Delhi,GlobalParts Ltd,Webcam,97,4,5,1,1000,83.5
+F87EE46F,2026-04-05,Mumbai-Delhi,FastShip Inc,Desk Chair,95,3,6,1,1231,46.1
+462E44B7,2025-09-22,Chennai-Delhi,ReliSource,USB Hub,76,3,2,0,1979,91.1
+8682FF5E,2025-07-01,Delhi-Bangalore,ReliSource,Monitor,81,4,4,0,391,97.2
+C5C2F4DC,2025-09-13,Delhi-Bangalore,GlobalParts Ltd,Printer,67,3,3,0,1692,76.5
+0B737DEB,2026-01-03,Mumbai-Chennai,ReliSource,Keyboard,44,6,11,1,795,61.6
+70EF3EBE,2025-11-11,Bangalore-Hyderabad,GlobalParts Ltd,Mouse,79,5,4,0,1442,44.5
+B4DC29A1,2026-01-23,Bangalore-Hyderabad,TechSupply Co,Laptop,19,3,5,1,1769,92.2
+31E5F0A6,2025-05-28,Mumbai-Delhi,ReliSource,Monitor,59,6,11,1,842,50.2
+5655542D,2025-11-04,Mumbai-Delhi,FastShip Inc,Scanner,47,4,4,0,923,45.4
+E57CA9AD,2026-02-13,Bangalore-Hyderabad,FastShip Inc,USB Hub,33,3,6,1,1762,92.6
+E20DAE86,2025-12-27,Mumbai-Delhi,PrimeParts,USB Hub,6,7,7,0,944,91.5
+2A2B96C4,2025-06-21,Chennai-Delhi,GlobalParts Ltd,USB Hub,47,5,6,1,1249,90.7
+0CA19C98,2025-08-21,Mumbai-Delhi,ReliSource,Printer,58,4,4,0,738,92.6
+04D444D4,2026-05-03,Chennai-Delhi,TechSupply Co,Mouse,90,7,6,0,1881,73.6
+E4C1D1FE,2025-09-23,Mumbai-Delhi,FastShip Inc,Desk Chair,21,3,8,1,1367,64.0
+D2B93CBE,2025-09-06,Bangalore-Hyderabad,ReliSource,Monitor,45,2,2,0,1154,68.1
+6788C18C,2025-08-15,Bangalore-Hyderabad,TechSupply Co,Monitor,24,6,11,1,1698,46.5
+160A62F8,2025-12-03,Bangalore-Hyderabad,GlobalParts Ltd,Desk Chair,43,5,10,1,332,59.0
+D8F5056B,2025-12-31,Delhi-Bangalore,ReliSource,Monitor,36,6,7,1,1130,42.3
+404E7C51,2025-05-21,Delhi-Bangalore,GlobalParts Ltd,Webcam,73,3,4,1,264,99.3
+DFAB3534,2025-12-08,Mumbai-Chennai,ReliSource,USB Hub,28,5,4,0,310,52.7
+CF2BB7AE,2025-10-12,Bangalore-Hyderabad,FastShip Inc,Headphones,82,2,7,1,560,45.0
+ED2AE596,2025-08-02,Bangalore-Hyderabad,TechSupply Co,Headphones,92,2,2,0,1124,92.3
+08450D94,2026-03-28,Mumbai-Chennai,GlobalParts Ltd,Laptop,12,6,6,0,1077,60.5
+DD14FB0B,2026-01-21,Delhi-Bangalore,FastShip Inc,Desk Chair,62,4,4,0,1173,72.1
+63B8CBF2,2026-02-01,Bangalore-Hyderabad,FastShip Inc,Scanner,50,3,6,1,1885,40.6
+0ACAF8C7,2025-10-23,Mumbai-Delhi,PrimeParts,Scanner,19,6,6,0,863,79.8
+00036322,2026-03-10,Mumbai-Chennai,TechSupply Co,Keyboard,59,7,10,1,502,70.0
+134BC0FD,2026-04-05,Bangalore-Hyderabad,FastShip Inc,Printer,93,4,3,0,207,99.3
+F2B263FF,2026-02-09,Bangalore-Hyderabad,PrimeParts,Monitor,5,3,6,1,647,84.7
+98F4F4D7,2026-05-13,Chennai-Delhi,GlobalParts Ltd,Scanner,49,3,4,1,642,60.9
+B36F1817,2025-10-16,Chennai-Delhi,TechSupply Co,Webcam,47,3,6,1,233,58.1
+73BBCFCA,2025-06-02,Mumbai-Delhi,ReliSource,USB Hub,53,4,6,1,1040,61.1
+2AE1AA24,2025-12-29,Chennai-Delhi,FastShip Inc,Monitor,23,6,7,1,1139,65.7
+5A5069FC,2025-07-16,Chennai-Delhi,GlobalParts Ltd,Printer,56,3,5,1,981,57.1
+79E7159E,2025-12-07,Bangalore-Hyderabad,FastShip Inc,Scanner,13,7,10,1,379,88.4
+F43CFACC,2025-08-21,Mumbai-Delhi,PrimeParts,Desk Chair,14,2,1,0,1216,85.0
+6E4A151A,2025-12-01,Mumbai-Delhi,ReliSource,Printer,75,6,8,1,1850,42.0
+FD504939,2026-04-14,Bangalore-Hyderabad,GlobalParts Ltd,Mouse,100,4,9,1,1131,73.1
+43894893,2025-12-19,Bangalore-Hyderabad,TechSupply Co,Webcam,60,2,2,0,1045,94.5
+02F75EBF,2025-08-16,Bangalore-Hyderabad,TechSupply Co,Webcam,29,7,10,1,1239,57.0
+CADAA8A1,2025-07-03,Mumbai-Chennai,ReliSource,Mouse,1,7,7,0,1049,42.0
+DF49404D,2026-04-15,Mumbai-Chennai,PrimeParts,Scanner,41,2,2,0,886,50.2
+67ED78D4,2025-12-24,Delhi-Bangalore,PrimeParts,Desk Chair,25,6,7,1,1462,78.7
+8F49CDF4,2026-02-17,Chennai-Delhi,ReliSource,Keyboard,82,2,7,1,999,98.6
+819E81DB,2026-04-04,Mumbai-Chennai,PrimeParts,Keyboard,56,3,4,1,673,46.0
+2574ECE6,2025-05-20,Mumbai-Delhi,PrimeParts,Desk Chair,98,3,5,1,1484,95.0
+A6D06D08,2025-06-03,Mumbai-Chennai,GlobalParts Ltd,Monitor,12,6,6,0,252,66.2
+A2C72CAD,2025-11-17,Chennai-Delhi,GlobalParts Ltd,Laptop,80,7,12,1,1649,72.6
+691189D1,2026-04-16,Bangalore-Hyderabad,TechSupply Co,Keyboard,59,2,4,1,1499,77.9
+D4A3299F,2025-12-16,Delhi-Bangalore,GlobalParts Ltd,Headphones,25,4,4,0,1296,90.4
+089E61C5,2026-01-09,Bangalore-Hyderabad,FastShip Inc,Laptop,36,7,12,1,369,96.1
+69D1C9EB,2026-03-16,Chennai-Delhi,TechSupply Co,Monitor,59,7,6,0,1420,47.4
+510D2591,2025-11-07,Mumbai-Chennai,GlobalParts Ltd,Monitor,10,3,3,0,1212,90.7
+C8F7016F,2025-10-01,Mumbai-Delhi,ReliSource,Laptop,53,3,4,1,350,69.2
+4B6BA533,2025-08-06,Delhi-Bangalore,ReliSource,Desk Chair,41,7,6,0,1497,94.5
+2508105A,2025-06-02,Mumbai-Chennai,TechSupply Co,Keyboard,85,3,3,0,1361,77.9
+BE1A75AB,2025-12-14,Mumbai-Chennai,FastShip Inc,USB Hub,79,2,1,0,1428,72.8
+FC88E342,2026-03-22,Mumbai-Chennai,TechSupply Co,Mouse,78,3,5,1,260,72.2
+CDD79C13,2025-07-15,Delhi-Bangalore,GlobalParts Ltd,Webcam,15,6,8,1,644,41.8
+48A2242F,2025-06-25,Mumbai-Delhi,GlobalParts Ltd,Headphones,36,3,3,0,1186,52.0
+455B4B3F,2026-01-21,Chennai-Delhi,FastShip Inc,USB Hub,96,2,2,0,1856,69.7
+FF4BD006,2025-06-12,Delhi-Bangalore,FastShip Inc,Keyboard,26,6,7,1,1607,90.8
+8A1842E5,2025-08-13,Bangalore-Hyderabad,TechSupply Co,Scanner,99,7,7,0,1403,58.7
+0B211774,2026-04-29,Bangalore-Hyderabad,ReliSource,USB Hub,55,3,6,1,1421,84.8
+78460788,2025-05-23,Mumbai-Delhi,PrimeParts,Desk Chair,55,4,6,1,609,74.0
+7F4788C5,2025-12-08,Mumbai-Delhi,ReliSource,Keyboard,5,4,7,1,1247,55.2
+5C609567,2025-11-11,Chennai-Delhi,PrimeParts,Webcam,51,5,5,0,261,46.9
+BBCD512D,2026-02-14,Delhi-Bangalore,FastShip Inc,Mouse,10,4,5,1,640,79.4
+B2AEFFC9,2025-10-13,Mumbai-Chennai,TechSupply Co,Laptop,41,4,4,0,1609,40.7
+2828A90D,2025-10-31,Bangalore-Hyderabad,PrimeParts,Webcam,30,4,4,0,1350,44.0
+3CE6D924,2026-04-18,Delhi-Bangalore,PrimeParts,Mouse,14,4,6,1,1348,56.7
+39553A78,2026-05-13,Mumbai-Delhi,PrimeParts,Desk Chair,88,6,11,1,1748,66.1
+CFD01FFD,2025-07-18,Delhi-Bangalore,TechSupply Co,USB Hub,64,4,4,0,295,99.4
+89C25F18,2026-01-26,Mumbai-Delhi,ReliSource,Keyboard,77,5,4,0,869,75.5
+AFE5E7C3,2025-12-07,Mumbai-Delhi,FastShip Inc,Laptop,83,3,5,1,1804,91.4
+ED671999,2025-09-15,Mumbai-Chennai,GlobalParts Ltd,Desk Chair,5,2,3,1,1292,95.1
+B29B917E,2026-04-16,Mumbai-Delhi,TechSupply Co,USB Hub,13,2,2,0,1899,88.2
+75BD0BAC,2026-01-02,Mumbai-Chennai,FastShip Inc,Webcam,52,7,7,0,363,73.4
+15CECCEB,2025-10-24,Chennai-Delhi,TechSupply Co,Desk Chair,39,4,5,1,1626,99.0
+578054B3,2025-06-14,Mumbai-Delhi,FastShip Inc,Scanner,14,5,10,1,259,53.4
+41B7D01B,2025-09-02,Mumbai-Delhi,FastShip Inc,Desk Chair,29,2,2,0,548,45.3
+FBED1495,2026-01-12,Mumbai-Chennai,PrimeParts,Laptop,89,7,12,1,1977,43.1
+46579E14,2026-05-10,Mumbai-Delhi,FastShip Inc,Monitor,34,2,1,0,874,81.3
+A8CC5F14,2025-09-14,Delhi-Bangalore,GlobalParts Ltd,Scanner,59,5,5,0,445,47.6
+602FA33D,2025-11-19,Chennai-Delhi,ReliSource,USB Hub,86,3,8,1,450,71.3
+A371FCB8,2026-04-25,Bangalore-Hyderabad,ReliSource,Headphones,42,3,5,1,1782,83.9
+0D62C259,2025-05-25,Mumbai-Chennai,FastShip Inc,Monitor,46,3,2,0,1343,90.1
+11633D3F,2025-05-27,Delhi-Bangalore,TechSupply Co,Monitor,64,3,6,1,323,52.7
+11BCD110,2026-03-22,Bangalore-Hyderabad,ReliSource,Mouse,63,7,7,0,414,60.4
+F8AA4FF1,2025-07-12,Chennai-Delhi,PrimeParts,Webcam,98,6,11,1,838,82.5
+52E35E81,2026-03-07,Chennai-Delhi,TechSupply Co,Keyboard,29,7,7,0,944,63.1
+1590AAF8,2025-07-11,Chennai-Delhi,PrimeParts,Mouse,100,5,10,1,1019,51.3
+3A129259,2025-11-23,Delhi-Bangalore,FastShip Inc,Scanner,83,4,5,1,409,48.8
+AA0BB5C5,2025-10-05,Mumbai-Delhi,GlobalParts Ltd,Laptop,59,2,5,1,583,56.0
+DD33E6C4,2026-01-10,Chennai-Delhi,ReliSource,Webcam,34,5,8,1,442,95.6
+CAE39102,2026-03-27,Bangalore-Hyderabad,GlobalParts Ltd,Keyboard,51,2,2,0,1228,65.9
+89078AAA,2025-11-08,Bangalore-Hyderabad,FastShip Inc,Webcam,13,4,3,0,300,78.9
+7CAF3F69,2026-02-24,Delhi-Bangalore,FastShip Inc,Mouse,52,7,8,1,561,75.6
+A63F0CFA,2025-10-20,Bangalore-Hyderabad,PrimeParts,Desk Chair,14,6,8,1,1595,43.0
+FEB5EBEB,2025-10-16,Delhi-Bangalore,TechSupply Co,Laptop,5,3,2,0,1378,56.0
+A2377852,2025-05-19,Mumbai-Delhi,FastShip Inc,Mouse,80,2,4,1,1632,82.9
+EE592C10,2026-04-23,Mumbai-Delhi,GlobalParts Ltd,Headphones,64,5,6,1,621,50.3
+A085911E,2025-06-21,Mumbai-Chennai,PrimeParts,Headphones,94,3,3,0,206,45.7
+B91466D4,2025-12-12,Chennai-Delhi,ReliSource,Headphones,89,6,9,1,688,50.2
+DFE4BB38,2025-06-28,Delhi-Bangalore,GlobalParts Ltd,Webcam,59,7,6,0,490,97.7
+27A3613F,2025-10-18,Bangalore-Hyderabad,FastShip Inc,Laptop,23,7,8,1,740,92.9
+F8E041A6,2026-03-02,Mumbai-Delhi,PrimeParts,Webcam,61,3,6,1,1394,40.1
+BC2C29C6,2025-11-18,Mumbai-Delhi,TechSupply Co,Laptop,73,3,4,1,1592,99.4
+92379ACF,2026-05-05,Chennai-Delhi,GlobalParts Ltd,Keyboard,100,3,5,1,392,46.0
+A2B3AA59,2025-09-26,Bangalore-Hyderabad,ReliSource,Webcam,70,7,7,0,727,79.8
+7096CFCE,2025-06-27,Bangalore-Hyderabad,TechSupply Co,Webcam,39,4,4,0,1654,60.0
+0562C998,2025-10-19,Chennai-Delhi,ReliSource,Monitor,35,6,11,1,1604,71.2
+EF2B5490,2026-04-06,Delhi-Bangalore,ReliSource,Mouse,85,7,6,0,490,61.4
+AC8382D3,2025-10-16,Chennai-Delhi,ReliSource,Webcam,27,2,2,0,1724,45.4
+E57FE18E,2025-11-18,Mumbai-Delhi,FastShip Inc,Printer,58,5,8,1,1994,71.6
+9433987F,2025-08-07,Mumbai-Chennai,FastShip Inc,Desk Chair,76,4,7,1,1054,96.7
+766529F4,2025-06-03,Delhi-Bangalore,TechSupply Co,Scanner,67,4,4,0,1637,60.6
+FD37F071,2025-08-06,Bangalore-Hyderabad,ReliSource,Scanner,45,6,5,0,790,46.6
+9912687E,2025-12-24,Delhi-Bangalore,ReliSource,Keyboard,67,2,3,1,793,77.4
+71F2F2C6,2025-12-11,Mumbai-Chennai,ReliSource,Headphones,9,7,7,0,1837,57.7
+4212DC64,2026-02-18,Delhi-Bangalore,FastShip Inc,Scanner,16,5,4,0,308,69.3
+99484CE0,2026-01-17,Mumbai-Chennai,TechSupply Co,Laptop,33,2,3,1,482,61.0
+C8E2459F,2025-08-13,Chennai-Delhi,PrimeParts,Keyboard,12,4,9,1,1660,56.2
+44C51588,2025-07-04,Bangalore-Hyderabad,PrimeParts,Monitor,38,7,7,0,648,41.9
+131A6150,2026-04-01,Bangalore-Hyderabad,ReliSource,Desk Chair,13,4,4,0,735,95.2
+22FF6C3A,2025-06-07,Delhi-Bangalore,PrimeParts,Desk Chair,87,6,6,0,1993,59.3
+259AF297,2025-07-12,Delhi-Bangalore,FastShip Inc,Keyboard,54,6,6,0,1335,52.0
+B4DBB7EA,2025-06-10,Mumbai-Chennai,PrimeParts,USB Hub,70,4,3,0,575,62.6
+069383E7,2026-02-23,Delhi-Bangalore,PrimeParts,USB Hub,89,5,4,0,841,70.2
+927DE2FC,2025-09-04,Mumbai-Chennai,ReliSource,Webcam,55,7,10,1,1155,65.2
+078427A5,2025-08-06,Mumbai-Delhi,PrimeParts,Laptop,99,5,6,1,1062,45.3
+8AB33573,2025-08-26,Mumbai-Chennai,GlobalParts Ltd,Scanner,66,3,5,1,964,47.6
+D467C92B,2025-11-08,Mumbai-Chennai,TechSupply Co,Desk Chair,17,6,8,1,1025,80.2
+AF8750CC,2026-01-22,Chennai-Delhi,ReliSource,Laptop,11,5,10,1,312,56.2
+39D37BB7,2025-10-09,Mumbai-Chennai,PrimeParts,Monitor,38,7,6,0,1358,68.9
+20B76FF0,2026-05-10,Mumbai-Delhi,TechSupply Co,Scanner,87,4,9,1,1246,84.4
+B4D9E89E,2026-01-19,Delhi-Bangalore,PrimeParts,Keyboard,72,2,5,1,1716,98.0
+BC4B5A26,2025-06-14,Delhi-Bangalore,FastShip Inc,Headphones,93,3,3,0,213,88.3
+D69FE9C1,2025-08-24,Delhi-Bangalore,TechSupply Co,Monitor,1,6,9,1,513,76.2
+42DF8927,2025-07-30,Mumbai-Delhi,GlobalParts Ltd,Mouse,14,2,4,1,1170,41.5
+70621574,2025-06-16,Bangalore-Hyderabad,TechSupply Co,Monitor,39,6,7,1,1028,69.0
+03DD3592,2026-02-01,Delhi-Bangalore,PrimeParts,Headphones,79,3,8,1,1595,66.3
+DC7B8E79,2025-06-06,Mumbai-Delhi,ReliSource,Keyboard,82,7,9,1,244,51.1
+5F2C1701,2026-02-21,Delhi-Bangalore,GlobalParts Ltd,Printer,95,7,10,1,1632,72.8
+C85E25BD,2026-03-10,Mumbai-Chennai,FastShip Inc,Monitor,76,5,6,1,1209,62.0
+B332F310,2026-04-26,Bangalore-Hyderabad,TechSupply Co,USB Hub,54,4,5,1,1866,65.5
+B5D991A7,2025-08-07,Bangalore-Hyderabad,TechSupply Co,Scanner,50,2,2,0,222,74.8
+D9027B5E,2026-04-03,Chennai-Delhi,ReliSource,Laptop,46,2,5,1,485,68.1
+0E286C43,2026-04-21,Mumbai-Chennai,TechSupply Co,Keyboard,46,7,8,1,1225,91.4
+D44DDF97,2025-06-30,Mumbai-Chennai,PrimeParts,Desk Chair,66,6,6,0,328,50.5
+8312CCB2,2025-09-13,Chennai-Delhi,FastShip Inc,USB Hub,92,3,3,0,1958,87.2
+A6AAFE10,2026-02-25,Mumbai-Chennai,ReliSource,Monitor,83,4,9,1,1190,62.6
+2566197C,2026-04-25,Delhi-Bangalore,PrimeParts,Printer,100,5,7,1,1549,71.5
+A924B6AC,2026-04-02,Mumbai-Chennai,PrimeParts,Scanner,45,3,6,1,1397,77.0
+C8A1E8E9,2026-01-26,Mumbai-Delhi,TechSupply Co,Keyboard,30,5,4,0,397,79.9
+72FD9D1B,2025-07-03,Bangalore-Hyderabad,FastShip Inc,Mouse,99,5,8,1,1855,95.0
+EEBF06D7,2025-05-29,Delhi-Bangalore,ReliSource,Desk Chair,9,3,2,0,326,76.7
+6CF4C0E6,2025-06-21,Mumbai-Delhi,ReliSource,Webcam,78,2,1,0,1492,90.4
+6DEC5C31,2025-12-07,Mumbai-Delhi,ReliSource,Desk Chair,18,3,3,0,1505,74.4
+5D08D4C8,2026-03-16,Mumbai-Chennai,ReliSource,USB Hub,87,3,3,0,785,53.5
+05636A44,2025-07-15,Bangalore-Hyderabad,PrimeParts,Mouse,12,7,7,0,1392,41.5
+5CF8051F,2025-10-11,Delhi-Bangalore,TechSupply Co,Keyboard,1,7,6,0,936,86.5
+44AE50AD,2026-02-18,Mumbai-Delhi,FastShip Inc,Keyboard,88,6,8,1,1694,97.5
+318BE9E2,2025-07-25,Chennai-Delhi,ReliSource,Mouse,27,7,10,1,1368,89.7
+101E9FE2,2025-06-14,Mumbai-Chennai,PrimeParts,Printer,18,6,6,0,1841,44.0
+8622F3B9,2026-02-12,Bangalore-Hyderabad,TechSupply Co,Scanner,11,5,8,1,460,86.9
+88E2EF40,2025-07-28,Mumbai-Delhi,ReliSource,Mouse,7,4,3,0,1431,72.4
+C5E43222,2026-03-07,Mumbai-Chennai,FastShip Inc,Desk Chair,91,2,2,0,932,44.1
+BC84C667,2026-03-04,Mumbai-Delhi,PrimeParts,Scanner,31,3,3,0,1947,71.1
+DA2864FE,2025-06-19,Mumbai-Chennai,ReliSource,Scanner,8,6,8,1,1318,81.9
+93B798C1,2026-02-23,Bangalore-Hyderabad,FastShip Inc,Laptop,5,2,4,1,892,65.3
+BE857D2E,2025-09-20,Mumbai-Delhi,GlobalParts Ltd,Mouse,71,3,3,0,1872,84.0
+A036189D,2026-03-24,Delhi-Bangalore,ReliSource,Monitor,73,7,6,0,1449,82.2
+02AD7C14,2025-07-28,Mumbai-Delhi,ReliSource,Scanner,95,2,2,0,1454,95.8
+7AEC3B51,2025-08-11,Delhi-Bangalore,FastShip Inc,Laptop,14,6,7,1,272,69.8
+7C08D12B,2026-01-07,Mumbai-Chennai,ReliSource,USB Hub,39,3,6,1,1800,91.0
+37741B99,2026-03-28,Mumbai-Delhi,TechSupply Co,Mouse,69,3,2,0,1445,91.6
+5A72776B,2025-07-11,Mumbai-Delhi,PrimeParts,USB Hub,7,7,10,1,992,85.9
+620167FB,2026-04-09,Bangalore-Hyderabad,ReliSource,Printer,18,7,7,0,436,66.3
+623ACE34,2026-04-25,Mumbai-Chennai,GlobalParts Ltd,Webcam,56,6,6,0,318,54.3
+B4BFC4C1,2025-11-01,Mumbai-Delhi,GlobalParts Ltd,Desk Chair,96,2,4,1,1741,93.3
+E0CE1211,2026-04-08,Mumbai-Delhi,TechSupply Co,Mouse,8,6,8,1,356,43.4
+AEF31EB5,2026-05-10,Mumbai-Chennai,TechSupply Co,Webcam,45,5,5,0,1433,79.3
+222A834F,2025-07-09,Delhi-Bangalore,PrimeParts,Desk Chair,62,3,3,0,1546,47.3
+6D0C5F6B,2026-03-21,Mumbai-Chennai,PrimeParts,Mouse,64,2,1,0,1644,84.1
+3C5034EF,2025-12-26,Delhi-Bangalore,ReliSource,Headphones,47,4,9,1,1797,73.1
+DE584A7F,2025-06-23,Chennai-Delhi,FastShip Inc,Webcam,90,7,7,0,1308,70.2
+A40D59E9,2025-08-25,Bangalore-Hyderabad,PrimeParts,USB Hub,36,2,2,0,360,52.2
+4C7DCF89,2025-06-04,Chennai-Delhi,GlobalParts Ltd,Headphones,95,3,8,1,1332,52.6
+380C43E1,2025-08-03,Delhi-Bangalore,TechSupply Co,Mouse,90,4,7,1,1101,79.0
+D04DF02B,2025-08-13,Mumbai-Delhi,ReliSource,Laptop,35,5,4,0,769,75.3
+7D620C88,2025-07-10,Mumbai-Delhi,TechSupply Co,Headphones,79,4,9,1,986,69.7
+6FC07C3E,2025-12-01,Bangalore-Hyderabad,TechSupply Co,Mouse,27,5,6,1,976,51.1
+4EE1D127,2025-09-27,Mumbai-Delhi,FastShip Inc,Laptop,70,5,7,1,1762,60.9
+0CD67D76,2025-12-25,Mumbai-Chennai,FastShip Inc,Scanner,28,2,4,1,1750,41.6
+CC99FC90,2026-03-14,Chennai-Delhi,ReliSource,Desk Chair,94,7,12,1,1706,85.1
+E11DCEB6,2026-05-07,Bangalore-Hyderabad,FastShip Inc,Printer,60,2,4,1,1068,74.4
+2FC61A87,2026-04-09,Chennai-Delhi,FastShip Inc,Keyboard,49,6,11,1,1157,84.7
+C2345330,2025-07-20,Mumbai-Delhi,FastShip Inc,Headphones,11,3,3,0,711,86.3
+EA9FD5A7,2026-03-22,Chennai-Delhi,ReliSource,Laptop,79,4,4,0,761,61.7
+7D637E0E,2026-01-11,Chennai-Delhi,TechSupply Co,Monitor,40,7,7,0,1364,79.6
+8334E7D2,2025-08-05,Delhi-Bangalore,ReliSource,USB Hub,3,4,9,1,1100,40.5
+738FDBDB,2025-09-22,Bangalore-Hyderabad,PrimeParts,Mouse,53,2,2,0,319,74.8
+FD21A15F,2025-12-29,Chennai-Delhi,PrimeParts,Webcam,9,2,2,0,1102,50.8
+41230BE9,2025-07-29,Bangalore-Hyderabad,GlobalParts Ltd,Mouse,81,4,4,0,557,48.8
+0862F6E6,2025-07-22,Mumbai-Delhi,GlobalParts Ltd,Monitor,84,6,9,1,278,51.1
+D644E5E0,2025-06-17,Bangalore-Hyderabad,PrimeParts,Webcam,6,6,11,1,1333,83.0
+AEEE551B,2025-09-30,Mumbai-Chennai,FastShip Inc,Laptop,87,2,5,1,1930,91.4
+A102246B,2026-02-05,Mumbai-Delhi,PrimeParts,Mouse,45,4,6,1,423,44.6
+B4A99DDC,2025-08-22,Chennai-Delhi,TechSupply Co,Mouse,27,5,4,0,867,74.2
+D750A4EE,2026-04-30,Mumbai-Delhi,ReliSource,Headphones,19,7,8,1,250,59.6
+463B4888,2025-06-27,Bangalore-Hyderabad,FastShip Inc,USB Hub,38,4,4,0,1473,41.9
+8AD4BC4C,2025-08-16,Mumbai-Chennai,GlobalParts Ltd,Scanner,4,4,3,0,417,76.5
+BF1908B8,2025-09-15,Chennai-Delhi,PrimeParts,Webcam,28,4,6,1,975,89.8
+DE2D9773,2025-07-06,Delhi-Bangalore,ReliSource,Monitor,10,2,5,1,659,73.9
+43403BDB,2025-06-04,Chennai-Delhi,ReliSource,Printer,94,6,9,1,448,90.9
+68362FB7,2025-12-28,Mumbai-Delhi,PrimeParts,USB Hub,85,6,11,1,1274,71.2
+C3F86292,2026-02-16,Delhi-Bangalore,PrimeParts,Headphones,32,4,4,0,873,54.6
+C5FD7F2E,2025-09-27,Bangalore-Hyderabad,FastShip Inc,Monitor,89,4,4,0,693,66.7
+F6CCAB79,2025-08-06,Mumbai-Delhi,FastShip Inc,Printer,65,5,5,0,356,94.9
+D7EB3A79,2026-03-30,Chennai-Delhi,GlobalParts Ltd,USB Hub,54,7,8,1,670,74.2
+D9D943D6,2025-09-01,Delhi-Bangalore,ReliSource,Scanner,86,3,5,1,482,76.3
+3C1BE415,2026-04-20,Mumbai-Chennai,TechSupply Co,Monitor,53,4,4,0,1062,70.3
+46C82E4E,2025-12-09,Bangalore-Hyderabad,GlobalParts Ltd,Keyboard,59,3,5,1,231,50.0
+05788988,2026-05-07,Chennai-Delhi,ReliSource,Monitor,17,5,5,0,1980,42.0
+98E52439,2025-06-11,Delhi-Bangalore,TechSupply Co,Keyboard,66,5,4,0,1975,71.8
+54BCDF5C,2025-08-25,Mumbai-Chennai,GlobalParts Ltd,Desk Chair,90,5,6,1,1340,54.5
+627AEBD5,2025-12-28,Mumbai-Chennai,FastShip Inc,Scanner,78,4,3,0,1462,46.5
+C26E18D1,2026-04-23,Mumbai-Delhi,FastShip Inc,USB Hub,53,7,6,0,1491,67.0
+EDF969EF,2026-05-16,Bangalore-Hyderabad,GlobalParts Ltd,Keyboard,93,5,5,0,1768,75.4
+2810E773,2025-08-28,Delhi-Bangalore,TechSupply Co,Scanner,76,6,5,0,957,80.4
+7E3CA8A3,2026-03-06,Mumbai-Chennai,ReliSource,Keyboard,66,5,6,1,1679,75.3
+16E36C76,2026-03-10,Mumbai-Chennai,ReliSource,Webcam,7,2,2,0,1355,71.1
+247DF307,2025-09-18,Chennai-Delhi,ReliSource,Headphones,42,6,8,1,986,59.1
+CA9EF842,2026-02-12,Mumbai-Delhi,GlobalParts Ltd,Desk Chair,67,3,3,0,769,74.5
+2EE2B00C,2025-10-22,Mumbai-Delhi,FastShip Inc,Headphones,22,6,6,0,442,57.3
+A5577900,2026-04-16,Delhi-Bangalore,GlobalParts Ltd,Headphones,34,5,6,1,1441,85.2
+EC6ABCBA,2025-05-24,Mumbai-Chennai,GlobalParts Ltd,Monitor,27,3,6,1,1330,90.3
+55881223,2025-10-29,Chennai-Delhi,TechSupply Co,Printer,69,3,2,0,1836,51.7
+7FBB7197,2025-07-24,Mumbai-Delhi,FastShip Inc,Mouse,37,5,10,1,1369,65.6
+DEB3E119,2025-10-03,Delhi-Bangalore,ReliSource,Headphones,15,5,7,1,1666,82.4
+4FB3FA82,2025-10-22,Bangalore-Hyderabad,ReliSource,Headphones,12,2,3,1,1970,48.2
+4932EC26,2025-05-25,Mumbai-Delhi,FastShip Inc,Monitor,96,4,7,1,1824,53.3
+D430B6A7,2025-05-30,Delhi-Bangalore,PrimeParts,Webcam,36,2,2,0,1128,77.8
+45F110D5,2025-09-15,Mumbai-Delhi,FastShip Inc,Laptop,56,6,9,1,405,95.9
+1E8EB3FC,2025-11-15,Delhi-Bangalore,PrimeParts,Laptop,82,6,6,0,1484,40.5
+859B4921,2026-02-17,Bangalore-Hyderabad,GlobalParts Ltd,Mouse,34,3,5,1,1162,49.1
+E8A43257,2025-09-23,Bangalore-Hyderabad,FastShip Inc,Keyboard,26,3,6,1,1500,92.6
+7D60C442,2025-09-30,Delhi-Bangalore,TechSupply Co,Desk Chair,9,6,11,1,1204,73.5
+5DF47B2A,2025-06-14,Delhi-Bangalore,TechSupply Co,Desk Chair,89,3,6,1,738,76.8
+A00B037E,2026-02-05,Delhi-Bangalore,FastShip Inc,USB Hub,68,7,9,1,1545,97.3
+5FE25005,2025-06-29,Delhi-Bangalore,FastShip Inc,USB Hub,63,4,9,1,1831,77.8
+62AA0A42,2026-05-04,Chennai-Delhi,ReliSource,Headphones,13,6,6,0,648,46.7
+015D16A2,2025-07-28,Bangalore-Hyderabad,FastShip Inc,Mouse,85,4,5,1,1070,46.9
+2D60E72C,2025-06-12,Mumbai-Delhi,FastShip Inc,Desk Chair,91,5,5,0,462,86.4
+5E022FEE,2025-09-25,Bangalore-Hyderabad,PrimeParts,Desk Chair,88,5,10,1,680,41.7
+B5CA7ACF,2025-05-23,Delhi-Bangalore,ReliSource,Laptop,72,4,6,1,1780,59.4
+541CC635,2026-02-06,Bangalore-Hyderabad,ReliSource,USB Hub,55,7,7,0,1016,55.6
+90B48D3E,2026-04-30,Bangalore-Hyderabad,GlobalParts Ltd,Webcam,82,2,2,0,1876,42.7

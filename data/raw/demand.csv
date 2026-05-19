@@ -1,0 +1,1001 @@
+date,product,warehouse,demand,month,day_of_week,is_weekend
+2025-10-25,USB Hub,Hyderabad,81,10,5,1
+2025-08-11,Keyboard,Mumbai,104,8,0,0
+2025-11-30,Scanner,Delhi,141,11,6,1
+2025-07-12,Scanner,Mumbai,115,7,5,1
+2026-03-17,Desk Chair,Bangalore,42,3,1,0
+2025-10-25,Printer,Mumbai,29,10,5,1
+2026-01-11,Printer,Hyderabad,73,1,6,1
+2026-03-13,Mouse,Chennai,72,3,4,0
+2026-04-26,Mouse,Bangalore,100,4,6,1
+2025-05-18,Webcam,Hyderabad,128,5,6,1
+2025-06-26,Mouse,Mumbai,4,6,3,0
+2025-07-19,Printer,Chennai,36,7,5,1
+2026-04-22,USB Hub,Bangalore,20,4,2,0
+2025-06-02,Headphones,Delhi,13,6,0,0
+2026-03-24,Laptop,Chennai,95,3,1,0
+2026-01-28,Desk Chair,Mumbai,47,1,2,0
+2026-01-05,Monitor,Chennai,38,1,0,0
+2026-05-14,Laptop,Hyderabad,21,5,3,0
+2025-08-14,Keyboard,Chennai,33,8,3,0
+2026-01-01,Mouse,Bangalore,188,1,3,0
+2026-04-18,Desk Chair,Bangalore,167,4,5,1
+2025-07-05,Headphones,Mumbai,103,7,5,1
+2025-08-15,Headphones,Chennai,139,8,4,0
+2026-04-10,Desk Chair,Mumbai,108,4,4,0
+2026-02-14,Mouse,Bangalore,150,2,5,1
+2025-08-13,USB Hub,Hyderabad,67,8,2,0
+2025-07-07,Mouse,Chennai,80,7,0,0
+2025-11-14,Desk Chair,Mumbai,96,11,4,0
+2025-07-28,USB Hub,Mumbai,64,7,0,0
+2025-11-14,Desk Chair,Bangalore,62,11,4,0
+2026-04-27,USB Hub,Bangalore,187,4,0,0
+2025-12-15,Webcam,Mumbai,55,12,0,0
+2025-10-30,Monitor,Delhi,108,10,3,0
+2026-04-07,USB Hub,Mumbai,199,4,1,0
+2025-06-24,Keyboard,Chennai,122,6,1,0
+2025-08-14,Printer,Delhi,152,8,3,0
+2026-05-04,Laptop,Chennai,154,5,0,0
+2025-11-22,Headphones,Delhi,169,11,5,1
+2025-07-30,Laptop,Hyderabad,86,7,2,0
+2025-08-27,Desk Chair,Delhi,6,8,2,0
+2025-07-24,Printer,Chennai,121,7,3,0
+2026-01-13,Webcam,Bangalore,199,1,1,0
+2025-10-31,USB Hub,Hyderabad,146,10,4,0
+2025-06-07,Printer,Mumbai,191,6,5,1
+2025-06-14,Desk Chair,Chennai,181,6,5,1
+2026-03-20,Keyboard,Hyderabad,11,3,4,0
+2026-01-18,Monitor,Chennai,55,1,6,1
+2025-10-20,Monitor,Chennai,17,10,0,0
+2025-07-03,Keyboard,Chennai,150,7,3,0
+2025-07-20,Keyboard,Chennai,130,7,6,1
+2025-10-11,Laptop,Chennai,55,10,5,1
+2025-08-21,Headphones,Hyderabad,141,8,3,0
+2026-05-01,Webcam,Hyderabad,193,5,4,0
+2025-11-08,Keyboard,Hyderabad,38,11,5,1
+2025-09-26,Mouse,Hyderabad,117,9,4,0
+2026-04-16,Scanner,Chennai,98,4,3,0
+2025-08-22,Mouse,Delhi,63,8,4,0
+2026-01-08,Printer,Mumbai,226,1,3,0
+2025-06-12,Webcam,Delhi,111,6,3,0
+2025-11-30,USB Hub,Bangalore,12,11,6,1
+2026-04-23,Mouse,Hyderabad,69,4,3,0
+2026-05-15,USB Hub,Mumbai,101,5,4,0
+2026-02-13,Scanner,Delhi,171,2,4,0
+2026-05-04,Monitor,Hyderabad,123,5,0,0
+2026-01-13,Mouse,Mumbai,122,1,1,0
+2025-12-25,Mouse,Chennai,78,12,3,0
+2026-03-13,Scanner,Bangalore,253,3,4,0
+2025-10-04,Scanner,Hyderabad,81,10,5,1
+2026-01-04,Printer,Mumbai,196,1,6,1
+2026-05-13,Scanner,Delhi,49,5,2,0
+2026-02-10,Headphones,Hyderabad,67,2,1,0
+2025-11-06,Monitor,Hyderabad,41,11,3,0
+2026-05-06,Desk Chair,Hyderabad,116,5,2,0
+2025-07-15,Scanner,Chennai,77,7,1,0
+2025-10-31,Mouse,Delhi,29,10,4,0
+2026-03-10,Mouse,Delhi,51,3,1,0
+2026-02-24,Keyboard,Mumbai,70,2,1,0
+2026-03-15,Webcam,Delhi,28,3,6,1
+2025-07-11,Printer,Chennai,106,7,4,0
+2025-07-16,Webcam,Mumbai,79,7,2,0
+2026-03-25,Mouse,Chennai,200,3,2,0
+2025-08-03,Desk Chair,Bangalore,145,8,6,1
+2026-03-06,Headphones,Hyderabad,185,3,4,0
+2026-01-28,Monitor,Delhi,184,1,2,0
+2026-01-31,Headphones,Chennai,214,1,5,1
+2026-01-08,Printer,Bangalore,146,1,3,0
+2026-03-30,Monitor,Bangalore,200,3,0,0
+2026-05-09,Keyboard,Chennai,19,5,5,1
+2025-11-01,Webcam,Delhi,169,11,5,1
+2025-09-12,Scanner,Chennai,103,9,4,0
+2026-05-02,Webcam,Delhi,53,5,5,1
+2025-10-09,USB Hub,Delhi,81,10,3,0
+2025-12-29,Laptop,Bangalore,158,12,0,0
+2026-05-14,Monitor,Hyderabad,117,5,3,0
+2025-11-19,Laptop,Mumbai,138,11,2,0
+2025-11-29,Headphones,Chennai,152,11,5,1
+2026-02-01,Laptop,Bangalore,234,2,6,1
+2026-04-01,Laptop,Chennai,186,4,2,0
+2025-08-22,Scanner,Chennai,130,8,4,0
+2025-10-08,Keyboard,Hyderabad,106,10,2,0
+2025-05-25,Monitor,Mumbai,22,5,6,1
+2026-04-05,Scanner,Delhi,235,4,6,1
+2025-08-04,Keyboard,Mumbai,25,8,0,0
+2025-12-26,Laptop,Mumbai,133,12,4,0
+2026-03-10,Webcam,Bangalore,51,3,1,0
+2026-03-28,Mouse,Mumbai,239,3,5,1
+2026-03-02,Webcam,Delhi,236,3,0,0
+2025-11-11,Scanner,Hyderabad,165,11,1,0
+2025-10-20,Laptop,Chennai,135,10,0,0
+2026-05-16,Laptop,Hyderabad,25,5,5,1
+2026-04-03,Keyboard,Mumbai,244,4,4,0
+2026-04-05,Keyboard,Bangalore,145,4,6,1
+2025-08-02,Scanner,Chennai,50,8,5,1
+2025-10-13,Keyboard,Bangalore,117,10,0,0
+2025-09-21,Headphones,Mumbai,108,9,6,1
+2025-12-11,Webcam,Mumbai,136,12,3,0
+2026-03-17,Scanner,Mumbai,158,3,1,0
+2025-12-05,Monitor,Delhi,47,12,4,0
+2026-03-24,Webcam,Mumbai,219,3,1,0
+2025-11-29,Keyboard,Bangalore,6,11,5,1
+2026-02-07,USB Hub,Bangalore,34,2,5,1
+2025-11-29,Mouse,Bangalore,162,11,5,1
+2025-05-26,Laptop,Delhi,122,5,0,0
+2025-08-26,Headphones,Bangalore,41,8,1,0
+2025-11-18,Desk Chair,Bangalore,52,11,1,0
+2025-06-17,Mouse,Bangalore,54,6,1,0
+2026-02-17,USB Hub,Chennai,89,2,1,0
+2025-12-13,Webcam,Bangalore,158,12,5,1
+2025-08-02,Printer,Delhi,102,8,5,1
+2025-11-10,Laptop,Delhi,137,11,0,0
+2026-05-12,Printer,Chennai,174,5,1,0
+2025-09-03,Webcam,Delhi,121,9,2,0
+2026-05-07,Webcam,Hyderabad,223,5,3,0
+2025-09-21,Headphones,Delhi,29,9,6,1
+2025-10-12,Headphones,Bangalore,52,10,6,1
+2025-07-17,Laptop,Delhi,39,7,3,0
+2025-07-31,USB Hub,Hyderabad,42,7,3,0
+2026-04-20,Webcam,Chennai,140,4,0,0
+2025-06-04,Scanner,Mumbai,18,6,2,0
+2026-02-20,Webcam,Chennai,10,2,4,0
+2025-11-20,USB Hub,Mumbai,80,11,3,0
+2026-04-27,Keyboard,Delhi,126,4,0,0
+2025-10-14,USB Hub,Mumbai,105,10,1,0
+2025-09-29,USB Hub,Hyderabad,120,9,0,0
+2026-03-02,Scanner,Chennai,246,3,0,0
+2025-08-24,USB Hub,Bangalore,51,8,6,1
+2026-04-08,Scanner,Chennai,125,4,2,0
+2026-03-21,Headphones,Hyderabad,23,3,5,1
+2025-06-17,Monitor,Bangalore,120,6,1,0
+2025-11-26,Scanner,Mumbai,103,11,2,0
+2026-05-10,Keyboard,Bangalore,157,5,6,1
+2026-03-26,Scanner,Delhi,250,3,3,0
+2025-06-03,Scanner,Bangalore,39,6,1,0
+2026-04-07,Laptop,Delhi,40,4,1,0
+2025-11-04,Webcam,Delhi,109,11,1,0
+2026-03-20,USB Hub,Delhi,7,3,4,0
+2025-06-10,Keyboard,Mumbai,86,6,1,0
+2026-05-12,Keyboard,Chennai,76,5,1,0
+2025-11-17,Monitor,Delhi,162,11,0,0
+2025-06-19,Printer,Chennai,95,6,3,0
+2026-05-13,Keyboard,Chennai,105,5,2,0
+2026-03-30,Printer,Delhi,242,3,0,0
+2026-01-03,USB Hub,Chennai,210,1,5,1
+2026-05-03,Mouse,Delhi,41,5,6,1
+2025-08-15,Webcam,Bangalore,34,8,4,0
+2025-11-06,Headphones,Hyderabad,157,11,3,0
+2025-06-04,Desk Chair,Bangalore,138,6,2,0
+2025-07-19,USB Hub,Mumbai,161,7,5,1
+2025-06-17,Mouse,Delhi,160,6,1,0
+2025-07-10,Webcam,Hyderabad,86,7,3,0
+2026-01-31,Laptop,Chennai,199,1,5,1
+2026-04-01,Monitor,Delhi,217,4,2,0
+2025-12-18,USB Hub,Delhi,48,12,3,0
+2026-03-12,Headphones,Bangalore,149,3,3,0
+2025-12-12,Desk Chair,Chennai,171,12,4,0
+2025-09-23,Keyboard,Chennai,56,9,1,0
+2026-01-13,USB Hub,Chennai,18,1,1,0
+2025-11-25,Keyboard,Hyderabad,45,11,1,0
+2026-01-17,Monitor,Bangalore,140,1,5,1
+2025-10-08,Monitor,Mumbai,133,10,2,0
+2026-04-01,Keyboard,Hyderabad,108,4,2,0
+2026-03-11,Printer,Mumbai,144,3,2,0
+2026-02-12,USB Hub,Chennai,224,2,3,0
+2026-02-25,Laptop,Bangalore,112,2,2,0
+2026-02-11,Monitor,Hyderabad,210,2,2,0
+2025-11-02,Webcam,Hyderabad,111,11,6,1
+2025-07-26,Webcam,Chennai,27,7,5,1
+2026-01-18,Printer,Delhi,116,1,6,1
+2025-08-18,Laptop,Bangalore,79,8,0,0
+2025-06-11,Mouse,Chennai,150,6,2,0
+2026-05-06,Desk Chair,Bangalore,29,5,2,0
+2025-09-08,Laptop,Chennai,33,9,0,0
+2025-07-08,Webcam,Bangalore,27,7,1,0
+2025-11-08,Headphones,Bangalore,100,11,5,1
+2025-12-22,Laptop,Delhi,145,12,0,0
+2025-12-10,Headphones,Mumbai,103,12,2,0
+2025-11-06,USB Hub,Mumbai,78,11,3,0
+2025-07-25,Scanner,Mumbai,33,7,4,0
+2025-06-25,Printer,Delhi,201,6,2,0
+2025-05-25,Keyboard,Mumbai,42,5,6,1
+2025-08-14,Keyboard,Chennai,139,8,3,0
+2025-10-12,Desk Chair,Chennai,60,10,6,1
+2025-11-06,Scanner,Hyderabad,67,11,3,0
+2026-04-18,USB Hub,Bangalore,17,4,5,1
+2025-07-07,Webcam,Hyderabad,10,7,0,0
+2025-07-13,Monitor,Mumbai,96,7,6,1
+2026-01-16,Webcam,Chennai,197,1,4,0
+2025-09-02,Desk Chair,Bangalore,5,9,1,0
+2025-05-24,Monitor,Delhi,131,5,5,1
+2025-12-30,Scanner,Hyderabad,74,12,1,0
+2025-06-27,Printer,Mumbai,145,6,4,0
+2026-03-16,Webcam,Delhi,207,3,0,0
+2025-12-12,Desk Chair,Bangalore,74,12,4,0
+2025-10-23,Printer,Hyderabad,124,10,3,0
+2025-09-01,Desk Chair,Bangalore,38,9,0,0
+2025-08-13,Laptop,Mumbai,80,8,2,0
+2025-12-11,Desk Chair,Bangalore,171,12,3,0
+2025-11-16,Headphones,Bangalore,117,11,6,1
+2026-02-27,Monitor,Mumbai,80,2,4,0
+2025-12-07,Webcam,Hyderabad,57,12,6,1
+2026-01-15,Headphones,Chennai,234,1,3,0
+2026-03-20,Scanner,Hyderabad,162,3,4,0
+2025-08-16,Webcam,Chennai,111,8,5,1
+2025-08-24,Printer,Bangalore,9,8,6,1
+2026-02-14,Webcam,Delhi,127,2,5,1
+2025-10-02,USB Hub,Delhi,153,10,3,0
+2025-09-28,Printer,Chennai,126,9,6,1
+2026-03-12,Headphones,Hyderabad,137,3,3,0
+2026-02-27,Monitor,Hyderabad,220,2,4,0
+2025-10-22,Webcam,Hyderabad,18,10,2,0
+2025-06-06,Webcam,Bangalore,86,6,4,0
+2025-06-11,USB Hub,Mumbai,186,6,2,0
+2025-07-31,Keyboard,Delhi,151,7,3,0
+2025-07-10,Scanner,Chennai,93,7,3,0
+2025-06-04,Desk Chair,Hyderabad,14,6,2,0
+2026-03-02,USB Hub,Hyderabad,93,3,0,0
+2026-03-24,Keyboard,Mumbai,146,3,1,0
+2025-12-09,Monitor,Delhi,106,12,1,0
+2025-09-17,Monitor,Delhi,108,9,2,0
+2025-06-07,Keyboard,Hyderabad,200,6,5,1
+2026-03-04,Desk Chair,Chennai,126,3,2,0
+2025-10-31,Scanner,Bangalore,59,10,4,0
+2025-10-25,Monitor,Bangalore,143,10,5,1
+2026-01-26,Printer,Chennai,176,1,0,0
+2026-03-27,Mouse,Chennai,151,3,4,0
+2025-10-01,Headphones,Delhi,87,10,2,0
+2025-10-01,Desk Chair,Hyderabad,51,10,2,0
+2026-02-13,Webcam,Delhi,171,2,4,0
+2025-07-19,Monitor,Chennai,99,7,5,1
+2026-02-20,Desk Chair,Mumbai,140,2,4,0
+2026-02-14,Scanner,Hyderabad,78,2,5,1
+2026-02-26,Scanner,Hyderabad,165,2,3,0
+2025-05-22,Scanner,Mumbai,229,5,3,0
+2025-07-24,Webcam,Delhi,138,7,3,0
+2025-10-25,Scanner,Mumbai,130,10,5,1
+2025-11-23,Webcam,Chennai,21,11,6,1
+2026-04-19,Printer,Delhi,172,4,6,1
+2025-09-18,USB Hub,Delhi,69,9,3,0
+2025-06-19,USB Hub,Bangalore,188,6,3,0
+2025-12-06,Keyboard,Mumbai,76,12,5,1
+2025-07-17,Mouse,Chennai,137,7,3,0
+2025-06-10,Mouse,Chennai,194,6,1,0
+2026-01-20,Mouse,Hyderabad,67,1,1,0
+2026-04-05,Monitor,Delhi,206,4,6,1
+2025-09-19,Mouse,Mumbai,81,9,4,0
+2025-07-29,Laptop,Hyderabad,159,7,1,0
+2026-04-16,USB Hub,Chennai,128,4,3,0
+2025-07-25,Headphones,Mumbai,171,7,4,0
+2025-10-31,Scanner,Mumbai,136,10,4,0
+2025-09-02,USB Hub,Bangalore,84,9,1,0
+2025-12-07,Desk Chair,Bangalore,185,12,6,1
+2025-12-05,Desk Chair,Chennai,198,12,4,0
+2025-08-27,Desk Chair,Delhi,23,8,2,0
+2025-12-24,Headphones,Delhi,150,12,2,0
+2026-04-12,Webcam,Delhi,144,4,6,1
+2025-10-11,Mouse,Bangalore,94,10,5,1
+2025-06-29,Monitor,Mumbai,104,6,6,1
+2025-10-27,USB Hub,Delhi,146,10,0,0
+2025-11-29,Headphones,Chennai,81,11,5,1
+2025-11-13,Webcam,Hyderabad,104,11,3,0
+2025-05-31,Headphones,Delhi,177,5,5,1
+2025-08-09,Keyboard,Mumbai,104,8,5,1
+2025-10-21,Mouse,Bangalore,84,10,1,0
+2025-06-28,Headphones,Hyderabad,83,6,5,1
+2025-11-05,Headphones,Bangalore,115,11,2,0
+2026-05-17,Keyboard,Delhi,223,5,6,1
+2025-06-15,Scanner,Bangalore,86,6,6,1
+2025-06-06,Mouse,Hyderabad,13,6,4,0
+2026-05-14,Headphones,Mumbai,62,5,3,0
+2026-01-07,Headphones,Hyderabad,124,1,2,0
+2025-07-31,Desk Chair,Delhi,121,7,3,0
+2026-01-24,Webcam,Hyderabad,194,1,5,1
+2025-05-22,Printer,Bangalore,109,5,3,0
+2025-08-19,Desk Chair,Delhi,109,8,1,0
+2026-03-13,Printer,Chennai,167,3,4,0
+2026-01-10,Desk Chair,Bangalore,6,1,5,1
+2026-02-07,Mouse,Delhi,108,2,5,1
+2025-11-22,Keyboard,Mumbai,77,11,5,1
+2025-09-26,Mouse,Chennai,75,9,4,0
+2025-09-01,Scanner,Hyderabad,111,9,0,0
+2026-04-07,Mouse,Bangalore,246,4,1,0
+2026-01-19,Laptop,Mumbai,138,1,0,0
+2025-08-10,Webcam,Bangalore,94,8,6,1
+2025-09-20,Printer,Mumbai,109,9,5,1
+2025-07-23,Laptop,Hyderabad,113,7,2,0
+2026-04-09,Mouse,Delhi,88,4,3,0
+2025-08-28,Mouse,Delhi,54,8,3,0
+2025-07-28,Laptop,Hyderabad,138,7,0,0
+2025-11-10,Headphones,Mumbai,24,11,0,0
+2025-10-20,Keyboard,Mumbai,104,10,0,0
+2026-02-16,Mouse,Hyderabad,82,2,0,0
+2026-03-12,Scanner,Mumbai,175,3,3,0
+2025-12-09,Printer,Mumbai,22,12,1,0
+2026-03-07,Mouse,Chennai,164,3,5,1
+2025-09-04,Monitor,Mumbai,87,9,3,0
+2025-07-07,Printer,Hyderabad,132,7,0,0
+2025-11-20,USB Hub,Mumbai,81,11,3,0
+2026-03-14,Scanner,Chennai,149,3,5,1
+2026-02-10,Mouse,Hyderabad,211,2,1,0
+2025-10-02,USB Hub,Chennai,5,10,3,0
+2026-05-09,Scanner,Delhi,95,5,5,1
+2025-06-04,Webcam,Hyderabad,144,6,2,0
+2025-06-18,Headphones,Bangalore,174,6,2,0
+2025-12-13,Printer,Bangalore,72,12,5,1
+2026-01-27,Printer,Chennai,157,1,1,0
+2025-09-06,Monitor,Mumbai,44,9,5,1
+2025-06-17,Webcam,Chennai,145,6,1,0
+2025-08-28,Keyboard,Chennai,32,8,3,0
+2025-05-21,Headphones,Bangalore,43,5,2,0
+2026-04-30,Printer,Mumbai,66,4,3,0
+2025-06-15,Mouse,Hyderabad,63,6,6,1
+2026-01-09,Headphones,Chennai,110,1,4,0
+2026-02-12,Monitor,Hyderabad,232,2,3,0
+2025-05-27,Mouse,Bangalore,173,5,1,0
+2025-11-15,Keyboard,Delhi,52,11,5,1
+2026-02-15,Keyboard,Bangalore,204,2,6,1
+2026-03-15,Printer,Hyderabad,180,3,6,1
+2026-02-25,Desk Chair,Delhi,243,2,2,0
+2025-11-21,Headphones,Bangalore,109,11,4,0
+2026-02-15,Keyboard,Bangalore,110,2,6,1
+2026-03-17,Webcam,Chennai,161,3,1,0
+2025-07-12,Scanner,Mumbai,96,7,5,1
+2025-10-24,Desk Chair,Bangalore,20,10,4,0
+2025-09-18,Keyboard,Mumbai,86,9,3,0
+2026-01-11,Mouse,Bangalore,70,1,6,1
+2025-10-15,Webcam,Chennai,11,10,2,0
+2026-05-12,Desk Chair,Hyderabad,113,5,1,0
+2025-10-22,Mouse,Hyderabad,57,10,2,0
+2025-08-27,USB Hub,Mumbai,52,8,2,0
+2025-11-25,Mouse,Chennai,43,11,1,0
+2026-04-12,Scanner,Chennai,154,4,6,1
+2025-07-02,USB Hub,Hyderabad,60,7,2,0
+2025-11-16,Scanner,Mumbai,81,11,6,1
+2025-08-26,Laptop,Bangalore,128,8,1,0
+2025-06-04,Printer,Bangalore,108,6,2,0
+2025-06-20,Monitor,Mumbai,124,6,4,0
+2025-12-10,Webcam,Delhi,199,12,2,0
+2025-08-02,Keyboard,Hyderabad,117,8,5,1
+2025-10-28,Mouse,Chennai,105,10,1,0
+2025-07-10,Mouse,Hyderabad,87,7,3,0
+2026-04-18,Headphones,Bangalore,197,4,5,1
+2026-01-27,Laptop,Bangalore,43,1,1,0
+2025-05-19,Webcam,Delhi,138,5,0,0
+2026-01-29,Webcam,Chennai,145,1,3,0
+2026-03-10,Webcam,Bangalore,119,3,1,0
+2026-01-04,Headphones,Delhi,178,1,6,1
+2025-07-16,Monitor,Chennai,150,7,2,0
+2025-12-04,Desk Chair,Hyderabad,124,12,3,0
+2026-04-20,Laptop,Mumbai,178,4,0,0
+2026-02-16,Scanner,Hyderabad,143,2,0,0
+2025-11-25,Webcam,Bangalore,129,11,1,0
+2025-10-18,Scanner,Mumbai,80,10,5,1
+2025-09-25,Monitor,Hyderabad,99,9,3,0
+2026-01-08,Monitor,Hyderabad,162,1,3,0
+2026-02-04,Monitor,Hyderabad,200,2,2,0
+2025-10-10,Mouse,Bangalore,23,10,4,0
+2025-08-31,USB Hub,Bangalore,86,8,6,1
+2025-07-31,Monitor,Hyderabad,57,7,3,0
+2026-02-24,Webcam,Chennai,164,2,1,0
+2026-03-30,Laptop,Bangalore,153,3,0,0
+2026-01-18,Laptop,Mumbai,196,1,6,1
+2025-12-08,Laptop,Chennai,66,12,0,0
+2025-08-08,Keyboard,Hyderabad,53,8,4,0
+2025-10-16,Webcam,Delhi,112,10,3,0
+2026-04-10,Scanner,Delhi,133,4,4,0
+2026-04-02,Mouse,Bangalore,55,4,3,0
+2025-12-10,Keyboard,Hyderabad,24,12,2,0
+2025-08-06,Scanner,Hyderabad,8,8,2,0
+2026-01-31,Webcam,Bangalore,31,1,5,1
+2026-03-30,Mouse,Delhi,227,3,0,0
+2025-10-16,Headphones,Bangalore,40,10,3,0
+2026-02-02,Mouse,Mumbai,82,2,0,0
+2025-11-05,Keyboard,Chennai,96,11,2,0
+2026-01-16,Laptop,Chennai,137,1,4,0
+2026-04-25,Laptop,Chennai,160,4,5,1
+2026-03-09,Mouse,Hyderabad,82,3,0,0
+2025-11-06,Monitor,Hyderabad,23,11,3,0
+2026-05-09,Scanner,Mumbai,230,5,5,1
+2025-08-23,Keyboard,Chennai,39,8,5,1
+2026-02-28,Scanner,Chennai,127,2,5,1
+2026-04-16,Mouse,Hyderabad,71,4,3,0
+2025-10-15,Webcam,Hyderabad,95,10,2,0
+2025-06-07,Monitor,Mumbai,116,6,5,1
+2026-05-08,Desk Chair,Mumbai,136,5,4,0
+2026-04-22,Webcam,Mumbai,127,4,2,0
+2025-12-18,Desk Chair,Delhi,174,12,3,0
+2025-11-09,Monitor,Chennai,159,11,6,1
+2025-08-21,USB Hub,Bangalore,8,8,3,0
+2025-07-01,Laptop,Delhi,36,7,1,0
+2026-03-13,Scanner,Hyderabad,9,3,4,0
+2026-05-09,Keyboard,Mumbai,56,5,5,1
+2025-12-17,Laptop,Bangalore,157,12,2,0
+2025-07-08,Webcam,Delhi,145,7,1,0
+2025-06-28,Desk Chair,Hyderabad,49,6,5,1
+2026-01-23,Keyboard,Bangalore,223,1,4,0
+2025-05-27,Monitor,Chennai,48,5,1,0
+2025-11-30,Mouse,Bangalore,76,11,6,1
+2026-03-03,Headphones,Mumbai,219,3,1,0
+2025-12-31,Laptop,Chennai,83,12,2,0
+2026-02-04,Laptop,Chennai,243,2,2,0
+2025-08-29,Laptop,Hyderabad,111,8,4,0
+2026-03-15,Printer,Mumbai,63,3,6,1
+2025-08-25,Laptop,Mumbai,70,8,0,0
+2026-04-05,Desk Chair,Chennai,25,4,6,1
+2025-10-20,USB Hub,Chennai,92,10,0,0
+2025-10-08,Keyboard,Mumbai,131,10,2,0
+2026-01-22,Headphones,Bangalore,155,1,3,0
+2026-02-28,Keyboard,Bangalore,122,2,5,1
+2025-11-18,Scanner,Chennai,146,11,1,0
+2025-08-11,USB Hub,Delhi,111,8,0,0
+2025-08-07,Mouse,Delhi,98,8,3,0
+2026-04-23,Mouse,Mumbai,216,4,3,0
+2025-09-15,Desk Chair,Mumbai,66,9,0,0
+2025-10-25,Mouse,Delhi,47,10,5,1
+2026-03-15,Headphones,Hyderabad,126,3,6,1
+2025-06-09,Printer,Bangalore,150,6,0,0
+2025-11-04,Keyboard,Bangalore,82,11,1,0
+2026-04-24,Keyboard,Chennai,190,4,4,0
+2025-09-03,Laptop,Mumbai,37,9,2,0
+2026-01-24,Keyboard,Delhi,188,1,5,1
+2025-10-14,Keyboard,Mumbai,82,10,1,0
+2026-04-30,Scanner,Bangalore,172,4,3,0
+2025-12-21,Mouse,Chennai,177,12,6,1
+2025-07-11,USB Hub,Hyderabad,58,7,4,0
+2026-03-22,Headphones,Mumbai,197,3,6,1
+2026-04-14,Headphones,Bangalore,228,4,1,0
+2026-04-22,Webcam,Bangalore,69,4,2,0
+2025-07-31,USB Hub,Mumbai,131,7,3,0
+2025-06-19,Webcam,Mumbai,140,6,3,0
+2026-05-15,Webcam,Mumbai,146,5,4,0
+2026-03-11,Printer,Delhi,47,3,2,0
+2025-08-24,USB Hub,Hyderabad,21,8,6,1
+2026-01-04,Headphones,Bangalore,49,1,6,1
+2026-05-05,USB Hub,Mumbai,146,5,1,0
+2026-03-23,Printer,Hyderabad,74,3,0,0
+2025-07-12,Mouse,Mumbai,36,7,5,1
+2025-07-23,Mouse,Hyderabad,168,7,2,0
+2025-08-26,Scanner,Hyderabad,43,8,1,0
+2025-08-22,Printer,Bangalore,23,8,4,0
+2026-04-29,Printer,Delhi,91,4,2,0
+2026-01-07,Webcam,Delhi,50,1,2,0
+2025-10-05,Scanner,Hyderabad,43,10,6,1
+2025-07-08,Scanner,Bangalore,96,7,1,0
+2025-11-28,Laptop,Chennai,94,11,4,0
+2025-10-02,Printer,Chennai,91,10,3,0
+2026-04-26,Webcam,Mumbai,54,4,6,1
+2025-07-21,Monitor,Bangalore,69,7,0,0
+2026-03-21,Mouse,Hyderabad,265,3,5,1
+2026-04-09,Monitor,Delhi,34,4,3,0
+2025-08-27,Keyboard,Delhi,93,8,2,0
+2025-08-22,Desk Chair,Chennai,47,8,4,0
+2025-08-26,Desk Chair,Delhi,115,8,1,0
+2026-03-22,Webcam,Bangalore,33,3,6,1
+2025-08-27,Keyboard,Hyderabad,75,8,2,0
+2025-07-18,Keyboard,Delhi,56,7,4,0
+2025-05-24,Headphones,Mumbai,96,5,5,1
+2025-05-31,Printer,Mumbai,108,5,5,1
+2026-04-23,Scanner,Chennai,160,4,3,0
+2025-07-03,Headphones,Hyderabad,41,7,3,0
+2026-05-13,USB Hub,Bangalore,48,5,2,0
+2025-08-22,Headphones,Bangalore,16,8,4,0
+2025-11-01,Monitor,Chennai,148,11,5,1
+2025-06-21,Scanner,Bangalore,58,6,5,1
+2025-12-22,Mouse,Mumbai,135,12,0,0
+2025-12-30,Scanner,Delhi,163,12,1,0
+2025-12-22,USB Hub,Chennai,191,12,0,0
+2025-08-21,Laptop,Bangalore,121,8,3,0
+2025-06-18,Headphones,Hyderabad,84,6,2,0
+2025-11-07,Webcam,Bangalore,97,11,4,0
+2026-04-16,Monitor,Chennai,9,4,3,0
+2025-10-02,Mouse,Delhi,122,10,3,0
+2025-07-23,Scanner,Mumbai,100,7,2,0
+2026-03-02,USB Hub,Hyderabad,207,3,0,0
+2025-10-05,Desk Chair,Chennai,128,10,6,1
+2026-04-22,Laptop,Hyderabad,199,4,2,0
+2026-03-18,Monitor,Mumbai,197,3,2,0
+2025-12-19,Mouse,Hyderabad,109,12,4,0
+2025-06-04,Desk Chair,Bangalore,101,6,2,0
+2026-05-04,USB Hub,Hyderabad,154,5,0,0
+2026-01-10,Laptop,Chennai,138,1,5,1
+2025-08-29,Laptop,Delhi,56,8,4,0
+2026-04-09,Laptop,Mumbai,215,4,3,0
+2025-07-11,Headphones,Chennai,87,7,4,0
+2025-05-25,Headphones,Bangalore,117,5,6,1
+2025-10-01,Mouse,Mumbai,63,10,2,0
+2026-03-09,Webcam,Bangalore,175,3,0,0
+2025-10-26,Keyboard,Hyderabad,53,10,6,1
+2025-11-24,Webcam,Bangalore,171,11,0,0
+2026-04-11,Keyboard,Bangalore,164,4,5,1
+2025-09-24,Webcam,Delhi,123,9,2,0
+2026-03-15,Webcam,Mumbai,107,3,6,1
+2025-08-21,Desk Chair,Chennai,75,8,3,0
+2025-08-24,Keyboard,Bangalore,75,8,6,1
+2025-07-04,USB Hub,Chennai,84,7,4,0
+2025-09-27,Webcam,Bangalore,30,9,5,1
+2025-06-04,Laptop,Hyderabad,34,6,2,0
+2026-04-02,Headphones,Hyderabad,185,4,3,0
+2026-02-13,Headphones,Delhi,199,2,4,0
+2026-01-29,Desk Chair,Delhi,185,1,3,0
+2025-08-15,Monitor,Chennai,33,8,4,0
+2026-03-07,Headphones,Hyderabad,61,3,5,1
+2025-10-13,Webcam,Chennai,76,10,0,0
+2026-03-21,Monitor,Hyderabad,256,3,5,1
+2025-05-25,Scanner,Delhi,35,5,6,1
+2025-08-14,USB Hub,Hyderabad,11,8,3,0
+2026-04-02,Keyboard,Mumbai,224,4,3,0
+2025-10-09,USB Hub,Delhi,46,10,3,0
+2026-03-02,Mouse,Delhi,168,3,0,0
+2025-07-22,Keyboard,Delhi,10,7,1,0
+2025-10-14,Laptop,Chennai,127,10,1,0
+2025-10-13,Desk Chair,Hyderabad,119,10,0,0
+2026-02-21,Mouse,Hyderabad,139,2,5,1
+2025-10-09,Scanner,Hyderabad,92,10,3,0
+2026-03-28,Desk Chair,Bangalore,99,3,5,1
+2026-01-01,Desk Chair,Delhi,120,1,3,0
+2025-05-24,Webcam,Mumbai,171,5,5,1
+2025-12-09,Keyboard,Hyderabad,88,12,1,0
+2026-01-23,Scanner,Hyderabad,41,1,4,0
+2025-12-28,USB Hub,Mumbai,146,12,6,1
+2026-05-15,Scanner,Hyderabad,79,5,4,0
+2026-03-22,Mouse,Hyderabad,165,3,6,1
+2025-10-08,Laptop,Chennai,103,10,2,0
+2025-12-13,USB Hub,Mumbai,163,12,5,1
+2025-07-17,Keyboard,Chennai,19,7,3,0
+2025-08-09,Printer,Bangalore,121,8,5,1
+2025-12-23,USB Hub,Mumbai,183,12,1,0
+2026-04-04,Webcam,Hyderabad,30,4,5,1
+2025-12-06,Headphones,Hyderabad,185,12,5,1
+2025-08-06,USB Hub,Chennai,82,8,2,0
+2025-08-01,Mouse,Bangalore,136,8,4,0
+2025-12-20,Printer,Bangalore,186,12,5,1
+2026-03-12,Mouse,Chennai,207,3,3,0
+2025-11-30,Keyboard,Bangalore,133,11,6,1
+2026-01-06,Laptop,Bangalore,181,1,1,0
+2025-11-10,Scanner,Hyderabad,25,11,0,0
+2026-02-14,Monitor,Delhi,185,2,5,1
+2026-02-14,Mouse,Delhi,100,2,5,1
+2026-02-28,Keyboard,Chennai,31,2,5,1
+2026-02-21,Monitor,Mumbai,110,2,5,1
+2025-07-28,Desk Chair,Chennai,134,7,0,0
+2026-04-02,Desk Chair,Delhi,241,4,3,0
+2025-06-17,Webcam,Bangalore,49,6,1,0
+2026-01-11,Webcam,Bangalore,66,1,6,1
+2025-06-10,USB Hub,Bangalore,28,6,1,0
+2025-07-26,Desk Chair,Bangalore,48,7,5,1
+2025-08-19,Monitor,Mumbai,75,8,1,0
+2025-11-22,Printer,Hyderabad,53,11,5,1
+2025-10-10,Laptop,Bangalore,103,10,4,0
+2025-08-19,Monitor,Hyderabad,29,8,1,0
+2025-10-05,Laptop,Chennai,8,10,6,1
+2026-02-14,Headphones,Hyderabad,29,2,5,1
+2025-06-27,Webcam,Delhi,22,6,4,0
+2025-11-06,Scanner,Hyderabad,111,11,3,0
+2026-01-22,Mouse,Delhi,105,1,3,0
+2025-06-13,Scanner,Delhi,113,6,4,0
+2025-11-16,USB Hub,Hyderabad,156,11,6,1
+2026-02-06,Keyboard,Hyderabad,144,2,4,0
+2025-07-04,Laptop,Bangalore,117,7,4,0
+2025-11-24,Headphones,Delhi,32,11,0,0
+2026-02-03,Scanner,Mumbai,173,2,1,0
+2025-08-27,USB Hub,Delhi,52,8,2,0
+2025-09-20,Scanner,Hyderabad,71,9,5,1
+2026-04-10,Desk Chair,Hyderabad,149,4,4,0
+2026-03-03,Monitor,Bangalore,121,3,1,0
+2025-06-19,Keyboard,Delhi,76,6,3,0
+2026-03-15,Desk Chair,Mumbai,27,3,6,1
+2026-01-09,USB Hub,Mumbai,212,1,4,0
+2026-04-15,Printer,Bangalore,51,4,2,0
+2025-06-27,Printer,Hyderabad,162,6,4,0
+2025-09-27,Printer,Delhi,84,9,5,1
+2026-02-23,Headphones,Chennai,109,2,0,0
+2025-10-16,Mouse,Chennai,72,10,3,0
+2025-11-30,Desk Chair,Mumbai,104,11,6,1
+2025-06-29,USB Hub,Mumbai,21,6,6,1
+2025-09-15,Webcam,Hyderabad,112,9,0,0
+2025-06-18,Desk Chair,Bangalore,93,6,2,0
+2026-05-13,Laptop,Delhi,157,5,2,0
+2025-05-18,Monitor,Hyderabad,109,5,6,1
+2026-02-22,Printer,Bangalore,78,2,6,1
+2025-11-26,Laptop,Mumbai,114,11,2,0
+2025-10-23,Headphones,Bangalore,75,10,3,0
+2025-10-31,Printer,Hyderabad,20,10,4,0
+2025-11-19,Printer,Bangalore,52,11,2,0
+2025-12-28,Laptop,Chennai,56,12,6,1
+2025-06-17,Keyboard,Mumbai,66,6,1,0
+2026-03-22,Mouse,Hyderabad,172,3,6,1
+2025-10-12,Scanner,Chennai,0,10,6,1
+2025-07-27,Mouse,Bangalore,151,7,6,1
+2025-11-12,Laptop,Delhi,60,11,2,0
+2025-10-22,Desk Chair,Chennai,51,10,2,0
+2026-05-17,Laptop,Hyderabad,50,5,6,1
+2026-04-27,Mouse,Chennai,210,4,0,0
+2025-11-20,Scanner,Bangalore,172,11,3,0
+2025-12-19,Mouse,Chennai,174,12,4,0
+2025-05-24,Laptop,Chennai,136,5,5,1
+2025-12-25,Headphones,Bangalore,62,12,3,0
+2025-09-06,Scanner,Chennai,18,9,5,1
+2025-07-01,Laptop,Delhi,163,7,1,0
+2025-06-19,Mouse,Mumbai,38,6,3,0
+2026-05-13,Monitor,Mumbai,62,5,2,0
+2025-09-14,Keyboard,Delhi,102,9,6,1
+2025-12-13,Headphones,Bangalore,185,12,5,1
+2025-10-04,Printer,Hyderabad,60,10,5,1
+2025-06-01,Headphones,Chennai,30,6,6,1
+2025-11-17,Mouse,Chennai,34,11,0,0
+2025-09-29,Mouse,Mumbai,35,9,0,0
+2025-12-26,USB Hub,Mumbai,124,12,4,0
+2025-07-25,Mouse,Delhi,18,7,4,0
+2025-09-11,Monitor,Delhi,122,9,3,0
+2026-04-27,Desk Chair,Chennai,211,4,0,0
+2026-04-06,Keyboard,Mumbai,163,4,0,0
+2025-12-15,Printer,Bangalore,53,12,0,0
+2025-10-13,Laptop,Delhi,104,10,0,0
+2026-01-07,Webcam,Bangalore,80,1,2,0
+2025-09-05,USB Hub,Mumbai,52,9,4,0
+2025-07-06,Desk Chair,Bangalore,84,7,6,1
+2025-09-04,Printer,Delhi,15,9,3,0
+2025-11-11,Mouse,Mumbai,84,11,1,0
+2025-09-25,USB Hub,Hyderabad,15,9,3,0
+2025-08-03,Printer,Delhi,68,8,6,1
+2026-02-15,Keyboard,Mumbai,188,2,6,1
+2025-09-06,Monitor,Chennai,121,9,5,1
+2026-02-15,Printer,Hyderabad,173,2,6,1
+2025-12-25,Keyboard,Bangalore,194,12,3,0
+2025-12-24,Laptop,Delhi,38,12,2,0
+2026-01-23,Laptop,Hyderabad,113,1,4,0
+2026-02-28,Laptop,Mumbai,145,2,5,1
+2026-03-06,Mouse,Hyderabad,212,3,4,0
+2025-06-21,Printer,Chennai,18,6,5,1
+2026-03-01,Scanner,Bangalore,229,3,6,1
+2025-12-24,Scanner,Delhi,112,12,2,0
+2025-09-26,USB Hub,Bangalore,114,9,4,0
+2026-01-21,USB Hub,Chennai,145,1,2,0
+2026-03-18,Printer,Delhi,129,3,2,0
+2026-05-17,Headphones,Chennai,193,5,6,1
+2025-10-31,Headphones,Mumbai,38,10,4,0
+2025-07-03,Desk Chair,Mumbai,67,7,3,0
+2025-10-07,USB Hub,Delhi,92,10,1,0
+2026-02-12,Desk Chair,Bangalore,62,2,3,0
+2026-02-20,Mouse,Chennai,145,2,4,0
+2025-07-25,USB Hub,Chennai,171,7,4,0
+2025-10-26,Desk Chair,Bangalore,95,10,6,1
+2026-02-09,Webcam,Delhi,228,2,0,0
+2025-07-02,Printer,Delhi,49,7,2,0
+2025-07-01,Mouse,Hyderabad,127,7,1,0
+2025-08-02,Webcam,Chennai,101,8,5,1
+2025-10-20,Webcam,Delhi,127,10,0,0
+2026-03-19,Desk Chair,Mumbai,64,3,3,0
+2026-04-05,Printer,Bangalore,225,4,6,1
+2025-09-30,Scanner,Delhi,71,9,1,0
+2026-01-30,Mouse,Delhi,117,1,4,0
+2025-09-20,Desk Chair,Delhi,102,9,5,1
+2026-02-12,USB Hub,Chennai,16,2,3,0
+2025-12-19,Scanner,Bangalore,174,12,4,0
+2025-06-30,Scanner,Chennai,59,6,0,0
+2025-07-26,Scanner,Chennai,45,7,5,1
+2025-06-10,Webcam,Delhi,126,6,1,0
+2026-03-16,USB Hub,Hyderabad,126,3,0,0
+2025-08-27,Printer,Mumbai,156,8,2,0
+2025-09-23,Monitor,Mumbai,10,9,1,0
+2025-09-21,Laptop,Mumbai,16,9,6,1
+2025-06-29,Webcam,Delhi,97,6,6,1
+2026-02-14,Mouse,Bangalore,102,2,5,1
+2025-06-14,Scanner,Chennai,98,6,5,1
+2026-02-02,USB Hub,Bangalore,115,2,0,0
+2026-04-27,Headphones,Delhi,51,4,0,0
+2025-12-25,Keyboard,Mumbai,53,12,3,0
+2025-09-08,Printer,Delhi,120,9,0,0
+2025-10-26,Printer,Chennai,121,10,6,1
+2025-08-08,Headphones,Mumbai,134,8,4,0
+2025-09-19,Keyboard,Mumbai,79,9,4,0
+2026-01-28,Keyboard,Chennai,128,1,2,0
+2025-09-19,USB Hub,Hyderabad,27,9,4,0
+2026-04-27,Webcam,Hyderabad,161,4,0,0
+2025-08-05,Keyboard,Chennai,81,8,1,0
+2025-05-31,Scanner,Mumbai,112,5,5,1
+2025-12-26,Webcam,Delhi,21,12,4,0
+2025-06-17,Scanner,Delhi,88,6,1,0
+2026-05-12,Monitor,Bangalore,204,5,1,0
+2025-11-01,Headphones,Bangalore,155,11,5,1
+2025-09-18,Scanner,Hyderabad,85,9,3,0
+2025-12-15,Scanner,Bangalore,110,12,0,0
+2026-01-03,Headphones,Bangalore,73,1,5,1
+2026-02-14,Printer,Bangalore,25,2,5,1
+2025-08-28,Keyboard,Delhi,27,8,3,0
+2025-11-14,Headphones,Chennai,69,11,4,0
+2025-06-06,Webcam,Chennai,18,6,4,0
+2025-10-18,Monitor,Mumbai,77,10,5,1
+2025-07-31,Keyboard,Hyderabad,133,7,3,0
+2025-08-11,Laptop,Delhi,66,8,0,0
+2025-06-20,USB Hub,Mumbai,109,6,4,0
+2025-08-11,Headphones,Bangalore,141,8,0,0
+2026-04-11,Webcam,Chennai,180,4,5,1
+2025-12-09,Webcam,Bangalore,43,12,1,0
+2026-03-16,Printer,Bangalore,81,3,0,0
+2025-12-07,Headphones,Mumbai,35,12,6,1
+2025-06-03,Webcam,Mumbai,133,6,1,0
+2025-09-14,Keyboard,Mumbai,22,9,6,1
+2025-09-09,Keyboard,Delhi,65,9,1,0
+2025-08-08,Scanner,Mumbai,43,8,4,0
+2026-01-23,Laptop,Bangalore,214,1,4,0
+2025-06-08,Scanner,Hyderabad,22,6,6,1
+2025-08-30,USB Hub,Mumbai,126,8,5,1
+2025-07-09,Scanner,Delhi,25,7,2,0
+2026-04-09,Mouse,Delhi,243,4,3,0
+2026-02-19,Monitor,Mumbai,235,2,3,0
+2026-02-23,Desk Chair,Delhi,230,2,0,0
+2025-06-15,Laptop,Chennai,185,6,6,1
+2025-06-06,Webcam,Delhi,176,6,4,0
+2026-01-31,USB Hub,Hyderabad,74,1,5,1
+2026-04-22,Keyboard,Hyderabad,162,4,2,0
+2025-08-11,Laptop,Hyderabad,86,8,0,0
+2025-11-11,Laptop,Delhi,20,11,1,0
+2025-12-01,Headphones,Hyderabad,52,12,0,0
+2026-05-02,Mouse,Mumbai,210,5,5,1
+2025-08-07,Mouse,Delhi,42,8,3,0
+2025-09-16,Keyboard,Hyderabad,87,9,1,0
+2025-07-26,Headphones,Hyderabad,141,7,5,1
+2025-10-01,Headphones,Bangalore,51,10,2,0
+2025-12-05,Webcam,Hyderabad,194,12,4,0
+2025-08-19,Laptop,Bangalore,129,8,1,0
+2025-10-14,Keyboard,Mumbai,10,10,1,0
+2026-02-01,USB Hub,Hyderabad,114,2,6,1
+2025-09-28,Desk Chair,Mumbai,25,9,6,1
+2026-03-03,Monitor,Bangalore,126,3,1,0
+2026-02-01,Scanner,Hyderabad,222,2,6,1
+2025-09-18,Headphones,Chennai,137,9,3,0
+2025-12-23,Webcam,Bangalore,204,12,1,0
+2025-11-15,USB Hub,Bangalore,78,11,5,1
+2026-04-08,Printer,Delhi,247,4,2,0
+2026-04-30,Scanner,Bangalore,57,4,3,0
+2025-06-04,Desk Chair,Bangalore,133,6,2,0
+2025-07-16,Desk Chair,Chennai,112,7,2,0
+2025-07-03,Keyboard,Chennai,41,7,3,0
+2025-06-17,Laptop,Chennai,45,6,1,0
+2025-12-22,Keyboard,Mumbai,112,12,0,0
+2025-08-18,Desk Chair,Delhi,127,8,0,0
+2026-01-15,Scanner,Mumbai,61,1,3,0
+2025-10-12,Laptop,Delhi,86,10,6,1
+2025-11-12,Headphones,Mumbai,77,11,2,0
+2025-07-26,USB Hub,Bangalore,88,7,5,1
+2026-03-15,Printer,Delhi,102,3,6,1
+2026-05-04,USB Hub,Chennai,194,5,0,0
+2026-03-07,Desk Chair,Mumbai,70,3,5,1
+2026-04-26,Webcam,Bangalore,38,4,6,1
+2026-03-22,USB Hub,Delhi,213,3,6,1
+2026-04-08,Mouse,Delhi,183,4,2,0
+2025-12-23,Desk Chair,Bangalore,124,12,1,0
+2025-09-25,Keyboard,Bangalore,77,9,3,0
+2025-09-22,Scanner,Mumbai,92,9,0,0
+2025-10-17,Scanner,Bangalore,37,10,4,0
+2026-05-15,Webcam,Delhi,225,5,4,0
+2025-12-11,Webcam,Mumbai,158,12,3,0
+2025-05-25,Laptop,Chennai,143,5,6,1
+2025-11-16,Mouse,Delhi,53,11,6,1
+2025-12-25,Webcam,Bangalore,176,12,3,0
+2026-03-21,Printer,Bangalore,134,3,5,1
+2025-06-29,Mouse,Hyderabad,42,6,6,1
+2026-04-09,Mouse,Hyderabad,248,4,3,0
+2026-05-11,Mouse,Hyderabad,88,5,0,0
+2025-07-27,USB Hub,Hyderabad,11,7,6,1
+2026-02-03,Monitor,Hyderabad,130,2,1,0
+2026-01-23,Webcam,Chennai,40,1,4,0
+2026-04-17,USB Hub,Mumbai,204,4,4,0
+2025-10-13,USB Hub,Bangalore,76,10,0,0
+2025-06-26,Keyboard,Chennai,94,6,3,0
+2025-09-19,Mouse,Mumbai,56,9,4,0
+2026-01-23,Webcam,Chennai,125,1,4,0
+2025-06-29,Printer,Bangalore,45,6,6,1
+2025-10-20,USB Hub,Hyderabad,75,10,0,0
+2026-01-05,Mouse,Hyderabad,197,1,0,0
+2025-06-22,Scanner,Mumbai,39,6,6,1
+2026-03-13,Mouse,Bangalore,193,3,4,0
+2025-08-25,Mouse,Mumbai,81,8,0,0
+2026-01-25,Headphones,Delhi,83,1,6,1
+2025-08-19,Headphones,Chennai,1,8,1,0
+2025-12-03,Monitor,Delhi,107,12,2,0
+2026-03-19,USB Hub,Hyderabad,223,3,3,0
+2026-02-21,Keyboard,Bangalore,208,2,5,1
+2025-10-17,Monitor,Bangalore,63,10,4,0
+2026-02-07,Mouse,Chennai,248,2,5,1
+2026-05-07,Headphones,Delhi,66,5,3,0
+2026-02-26,Webcam,Mumbai,10,2,3,0
+2026-01-22,Webcam,Bangalore,178,1,3,0
+2025-07-09,Keyboard,Hyderabad,78,7,2,0
+2025-12-08,Laptop,Bangalore,172,12,0,0
+2025-12-08,Desk Chair,Hyderabad,54,12,0,0
+2026-02-24,Laptop,Bangalore,218,2,1,0
+2025-11-20,Scanner,Hyderabad,122,11,3,0
+2025-08-25,Laptop,Chennai,138,8,0,0
+2026-02-08,Monitor,Delhi,28,2,6,1
+2025-09-14,Monitor,Delhi,95,9,6,1
+2026-04-28,Monitor,Bangalore,129,4,1,0
+2025-11-21,Monitor,Mumbai,97,11,4,0
+2026-03-10,USB Hub,Mumbai,152,3,1,0
+2025-05-30,Printer,Chennai,143,5,4,0
+2026-04-16,Keyboard,Delhi,180,4,3,0
+2026-02-12,USB Hub,Bangalore,55,2,3,0
+2025-12-11,Mouse,Hyderabad,61,12,3,0
+2026-03-06,Laptop,Delhi,39,3,4,0
+2026-02-09,USB Hub,Delhi,16,2,0,0
+2025-07-22,Mouse,Hyderabad,35,7,1,0
+2025-07-10,Webcam,Chennai,80,7,3,0
+2025-11-26,Laptop,Chennai,117,11,2,0
+2026-01-13,Laptop,Hyderabad,211,1,1,0
+2025-08-03,Monitor,Hyderabad,10,8,6,1
+2026-02-13,Laptop,Hyderabad,76,2,4,0
+2025-09-02,USB Hub,Mumbai,8,9,1,0
+2025-07-08,Scanner,Delhi,94,7,1,0
+2025-12-23,Desk Chair,Hyderabad,57,12,1,0
+2025-11-05,Laptop,Bangalore,153,11,2,0
+2025-09-23,Headphones,Hyderabad,107,9,1,0
+2026-04-30,Desk Chair,Hyderabad,58,4,3,0
+2025-07-05,Headphones,Bangalore,76,7,5,1
+2025-09-22,Headphones,Bangalore,70,9,0,0
+2025-07-19,USB Hub,Hyderabad,18,7,5,1
+2025-10-25,Printer,Delhi,79,10,5,1
+2025-11-15,Monitor,Mumbai,18,11,5,1
+2026-02-23,Mouse,Bangalore,84,2,0,0
+2026-04-17,Mouse,Bangalore,201,4,4,0
+2026-02-18,USB Hub,Delhi,38,2,2,0
+2025-12-20,Scanner,Hyderabad,69,12,5,1
+2025-07-20,Laptop,Delhi,65,7,6,1
+2025-10-24,Keyboard,Chennai,66,10,4,0
+2026-03-26,Desk Chair,Chennai,252,3,3,0
+2026-02-06,Desk Chair,Chennai,201,2,4,0
+2026-03-24,USB Hub,Bangalore,207,3,1,0
+2025-12-08,Mouse,Mumbai,38,12,0,0
+2025-11-13,Laptop,Mumbai,23,11,3,0
+2025-06-23,Laptop,Bangalore,70,6,0,0
+2025-10-30,USB Hub,Delhi,87,10,3,0
+2025-10-29,Monitor,Delhi,18,10,2,0
+2025-06-25,Mouse,Mumbai,119,6,2,0
+2025-08-31,Headphones,Mumbai,95,8,6,1
+2025-08-25,Headphones,Bangalore,6,8,0,0
+2025-08-05,Keyboard,Delhi,60,8,1,0
+2025-05-26,Monitor,Chennai,187,5,0,0
+2026-04-18,Keyboard,Mumbai,9,4,5,1
+2025-08-24,Mouse,Hyderabad,101,8,6,1
+2025-07-31,Headphones,Hyderabad,57,7,3,0
+2025-11-26,USB Hub,Delhi,16,11,2,0
+2026-04-18,Monitor,Mumbai,141,4,5,1
+2025-12-30,Laptop,Chennai,139,12,1,0
+2026-02-13,Desk Chair,Hyderabad,58,2,4,0
+2025-09-08,Laptop,Bangalore,116,9,0,0
+2025-10-29,Headphones,Delhi,148,10,2,0
+2026-04-26,Headphones,Delhi,18,4,6,1
+2025-07-04,Mouse,Mumbai,162,7,4,0
+2026-04-12,Laptop,Hyderabad,197,4,6,1
+2025-08-13,USB Hub,Bangalore,42,8,2,0
+2025-09-30,Webcam,Bangalore,31,9,1,0
+2026-03-25,USB Hub,Delhi,176,3,2,0
+2026-04-13,Webcam,Hyderabad,225,4,0,0
+2026-02-04,Printer,Bangalore,59,2,2,0
+2026-05-10,Desk Chair,Chennai,70,5,6,1
+2025-11-22,Webcam,Bangalore,110,11,5,1
+2026-01-04,Keyboard,Hyderabad,214,1,6,1
+2025-09-17,Desk Chair,Mumbai,74,9,2,0
+2025-08-12,Scanner,Bangalore,48,8,1,0
+2025-08-15,Webcam,Chennai,133,8,4,0
+2025-07-04,Printer,Mumbai,151,7,4,0
+2026-05-11,Webcam,Delhi,169,5,0,0
+2025-08-09,Scanner,Delhi,78,8,5,1
+2025-07-29,Scanner,Chennai,34,7,1,0
+2026-04-14,Monitor,Hyderabad,140,4,1,0
+2026-01-29,Printer,Mumbai,29,1,3,0
+2026-03-13,Scanner,Hyderabad,12,3,4,0
+2025-11-09,Keyboard,Bangalore,166,11,6,1
+2025-07-18,USB Hub,Bangalore,33,7,4,0
+2025-12-06,Printer,Chennai,116,12,5,1
+2025-12-26,Mouse,Chennai,157,12,4,0
+2025-06-06,Monitor,Chennai,77,6,4,0
+2026-02-11,Keyboard,Mumbai,231,2,2,0
+2026-04-19,Printer,Delhi,51,4,6,1
+2025-12-17,Monitor,Delhi,185,12,2,0
+2025-09-02,Desk Chair,Hyderabad,56,9,1,0
+2025-08-14,Monitor,Mumbai,32,8,3,0
+2026-01-31,Laptop,Delhi,90,1,5,1
+2025-06-11,Keyboard,Mumbai,176,6,2,0
+2025-06-22,Headphones,Chennai,118,6,6,1
+2025-07-16,Webcam,Mumbai,154,7,2,0
+2025-11-11,Scanner,Chennai,73,11,1,0
+2026-01-24,Webcam,Chennai,71,1,5,1
+2025-11-23,Scanner,Hyderabad,140,11,6,1
+2025-11-10,Scanner,Mumbai,21,11,0,0
+2025-06-30,USB Hub,Mumbai,92,6,0,0
+2026-01-14,Headphones,Chennai,222,1,2,0
+2026-01-12,Printer,Hyderabad,43,1,0,0
+2025-12-27,Scanner,Mumbai,103,12,5,1
+2025-12-15,Desk Chair,Mumbai,23,12,0,0
+2025-10-02,USB Hub,Mumbai,61,10,3,0
+2025-08-24,Monitor,Mumbai,63,8,6,1
+2026-01-13,USB Hub,Delhi,123,1,1,0
+2025-07-05,Scanner,Bangalore,101,7,5,1
+2025-10-26,Headphones,Delhi,115,10,6,1
+2026-03-06,Scanner,Mumbai,142,3,4,0
+2025-10-18,Keyboard,Hyderabad,109,10,5,1
+2025-11-03,USB Hub,Delhi,28,11,0,0
+2025-07-24,USB Hub,Chennai,76,7,3,0
+2025-10-25,Printer,Bangalore,122,10,5,1
+2025-05-22,Scanner,Chennai,52,5,3,0
+2026-04-13,Keyboard,Delhi,156,4,0,0
+2025-08-29,Laptop,Bangalore,71,8,4,0
+2025-11-14,Desk Chair,Mumbai,26,11,4,0
+2025-08-04,Mouse,Delhi,103,8,0,0
+2025-08-10,Laptop,Delhi,90,8,6,1
+2026-05-17,Desk Chair,Delhi,23,5,6,1
+2025-10-07,Mouse,Chennai,79,10,1,0
+2025-09-08,Mouse,Mumbai,138,9,0,0
+2026-03-14,Monitor,Delhi,61,3,5,1
+2026-05-10,Scanner,Chennai,167,5,6,1
+2026-03-27,USB Hub,Mumbai,136,3,4,0
+2025-06-19,Printer,Hyderabad,188,6,3,0
+2026-03-28,Monitor,Mumbai,157,3,5,1
+2025-11-26,Headphones,Chennai,109,11,2,0
+2026-01-08,Monitor,Bangalore,21,1,3,0
+2025-05-18,Webcam,Hyderabad,152,5,6,1
+2025-07-11,Mouse,Mumbai,31,7,4,0
+2025-12-19,Keyboard,Delhi,40,12,4,0
+2025-12-13,Mouse,Bangalore,131,12,5,1
+2025-07-05,Printer,Mumbai,70,7,5,1
+2025-12-14,Keyboard,Mumbai,161,12,6,1
+2026-04-19,Printer,Delhi,22,4,6,1
+2026-03-13,Keyboard,Chennai,105,3,4,0
+2026-03-23,Laptop,Hyderabad,127,3,0,0
+2025-05-20,Laptop,Bangalore,49,5,1,0
+2025-11-16,Scanner,Bangalore,113,11,6,1
+2026-05-09,Keyboard,Chennai,101,5,5,1
+2025-05-30,Mouse,Chennai,71,5,4,0
+2025-12-18,USB Hub,Delhi,56,12,3,0
+2026-03-12,Desk Chair,Hyderabad,206,3,3,0
+2026-01-14,Monitor,Hyderabad,48,1,2,0
+2026-03-02,Keyboard,Hyderabad,40,3,0,0
+2025-08-14,Monitor,Delhi,108,8,3,0
+2026-03-03,Desk Chair,Delhi,222,3,1,0
+2026-05-13,Headphones,Chennai,122,5,2,0
+2025-12-16,Laptop,Mumbai,93,12,1,0
+2025-12-20,Mouse,Chennai,181,12,5,1
+2025-05-21,USB Hub,Delhi,186,5,2,0
+2026-04-30,USB Hub,Chennai,216,4,3,0
+2025-08-13,Keyboard,Hyderabad,61,8,2,0
+2026-01-26,Headphones,Chennai,149,1,0,0
+2025-11-18,Scanner,Mumbai,17,11,1,0
+2025-10-23,Printer,Mumbai,16,10,3,0
+2025-08-14,Webcam,Bangalore,61,8,3,0
+2026-02-17,USB Hub,Bangalore,221,2,1,0
+2025-08-04,Printer,Bangalore,121,8,0,0
+2025-10-23,USB Hub,Chennai,108,10,3,0
+2025-07-31,Scanner,Hyderabad,165,7,3,0
+2025-09-24,Scanner,Delhi,133,9,2,0
+2025-09-08,USB Hub,Chennai,59,9,0,0
+2025-08-05,Webcam,Hyderabad,114,8,1,0
+2025-12-12,Monitor,Bangalore,83,12,4,0
+2026-02-26,Headphones,Hyderabad,113,2,3,0
+2026-01-28,Mouse,Delhi,103,1,2,0
+2025-10-10,Scanner,Bangalore,43,10,4,0
+2025-08-02,Mouse,Chennai,76,8,5,1
+2026-02-05,Headphones,Chennai,106,2,3,0
+2025-07-01,Mouse,Bangalore,135,7,1,0
+2026-01-22,Mouse,Hyderabad,213,1,3,0
+2025-07-24,Printer,Chennai,74,7,3,0
+2025-06-04,Scanner,Mumbai,138,6,2,0
+2025-12-23,Headphones,Delhi,169,12,1,0
+2025-11-08,Scanner,Delhi,146,11,5,1
+2025-10-09,USB Hub,Chennai,74,10,3,0
+2026-04-26,USB Hub,Hyderabad,241,4,6,1
+2025-09-04,USB Hub,Delhi,102,9,3,0
+2025-06-25,Headphones,Bangalore,157,6,2,0
+2026-04-20,Monitor,Chennai,140,4,0,0
+2025-08-01,Laptop,Bangalore,15,8,4,0
+2025-10-14,USB Hub,Hyderabad,100,10,1,0
+2025-06-24,Headphones,Chennai,148,6,1,0
+2025-06-15,Mouse,Chennai,69,6,6,1
+2026-01-11,USB Hub,Chennai,179,1,6,1
+2025-06-12,Desk Chair,Mumbai,109,6,3,0
+2026-02-25,Keyboard,Bangalore,63,2,2,0
+2025-09-03,Laptop,Bangalore,6,9,2,0
+2025-06-17,Monitor,Bangalore,157,6,1,0
+2025-09-06,Keyboard,Delhi,26,9,5,1
+2026-04-24,Laptop,Mumbai,233,4,4,0
