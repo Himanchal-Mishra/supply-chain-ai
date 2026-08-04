@@ -2,6 +2,8 @@
 
 An end-to-end supply chain analytics platform built with Python, SQL, Machine Learning, and Streamlit. The system monitors inventory, forecasts demand, predicts delivery delays, detects anomalies, and auto-generates executive PDF reports.
 
+Live working app link : https://supply-chain-ai-bnpq4frbbyfluvvnjoshrx.streamlit.app/ 
+
 ---
 
 ##  Dashboard Preview
